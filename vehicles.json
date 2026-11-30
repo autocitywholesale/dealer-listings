@@ -5483,6 +5483,40 @@
         "Build date": "02/2023"
       },
       "sold": false
+    },
+    {
+      "vin": "KL77LJE21RC172617",
+      "slug": "ea4wlbhava0o",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "km": 63179,
+      "photos": [
+        "incoming/KL77LJE21RC172617/1.jpg",
+        "incoming/KL77LJE21RC172617/2.jpg",
+        "incoming/KL77LJE21RC172617/3.jpg",
+        "incoming/KL77LJE21RC172617/4.jpg",
+        "incoming/KL77LJE21RC172617/5.jpg",
+        "incoming/KL77LJE21RC172617/6.jpg",
+        "incoming/KL77LJE21RC172617/7.jpg",
+        "incoming/KL77LJE21RC172617/8.jpg",
+        "incoming/KL77LJE21RC172617/9.jpg",
+        "incoming/KL77LJE21RC172617/10.jpg",
+        "incoming/KL77LJE21RC172617/11.jpg",
+        "incoming/KL77LJE21RC172617/12.jpg",
+        "incoming/KL77LJE21RC172617/13.jpg",
+        "incoming/KL77LJE21RC172617/14.jpg",
+        "incoming/KL77LJE21RC172617/15.jpg",
+        "incoming/KL77LJE21RC172617/16.jpg"
+      ],
+      "specs": {
+        "Body": "SUV, 4-door",
+        "Engine": "1.2L turbo 3-cylinder, gasoline",
+        "Drivetrain": "FWD",
+        "Factory tire size (door label)": "245/45R19 H on 19x8J rims front and rear",
+        "Build date": "11/2023"
+      },
+      "sold": false
     }
   ]
 }
