@@ -5413,6 +5413,43 @@
         "Build date": "08/2017"
       },
       "sold": false
+    },
+    {
+      "vin": "JF2GTHNC6MH393602",
+      "slug": "up10mob3adv5",
+      "year": 2021,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "km": 130673,
+      "photos": [
+        "incoming/JF2GTHNC6MH393602/1.jpg",
+        "incoming/JF2GTHNC6MH393602/2.jpg",
+        "incoming/JF2GTHNC6MH393602/3.jpg",
+        "incoming/JF2GTHNC6MH393602/4.jpg",
+        "incoming/JF2GTHNC6MH393602/5.jpg",
+        "incoming/JF2GTHNC6MH393602/6.jpg",
+        "incoming/JF2GTHNC6MH393602/7.jpg",
+        "incoming/JF2GTHNC6MH393602/8.jpg",
+        "incoming/JF2GTHNC6MH393602/9.jpg",
+        "incoming/JF2GTHNC6MH393602/10.jpg",
+        "incoming/JF2GTHNC6MH393602/11.jpg",
+        "incoming/JF2GTHNC6MH393602/12.jpg",
+        "incoming/JF2GTHNC6MH393602/13.jpg",
+        "incoming/JF2GTHNC6MH393602/14.jpg",
+        "incoming/JF2GTHNC6MH393602/15.jpg",
+        "incoming/JF2GTHNC6MH393602/16.jpg",
+        "incoming/JF2GTHNC6MH393602/17.jpg",
+        "incoming/JF2GTHNC6MH393602/18.jpg"
+      ],
+      "specs": {
+        "Body": "SUV, 5-door",
+        "Engine": "2.5L 4-cylinder, gasoline",
+        "Transmission": "CVT",
+        "Drivetrain": "AWD",
+        "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
+        "Build date": "08/2021"
+      },
+      "sold": false
     }
   ]
 }
