@@ -5344,6 +5344,37 @@
         "Build date": "05/2023"
       },
       "sold": false
+    },
+    {
+      "vin": "JF2SKEEC5PH541707",
+      "slug": "dnjfwtma1iii",
+      "year": 2023,
+      "make": "Subaru",
+      "model": "Forester",
+      "km": 47794,
+      "photos": [
+        "incoming/JF2SKEEC5PH541707/1.jpg",
+        "incoming/JF2SKEEC5PH541707/2.jpg",
+        "incoming/JF2SKEEC5PH541707/3.jpg",
+        "incoming/JF2SKEEC5PH541707/4.jpg",
+        "incoming/JF2SKEEC5PH541707/5.jpg",
+        "incoming/JF2SKEEC5PH541707/6.jpg",
+        "incoming/JF2SKEEC5PH541707/7.jpg",
+        "incoming/JF2SKEEC5PH541707/8.jpg",
+        "incoming/JF2SKEEC5PH541707/9.jpg",
+        "incoming/JF2SKEEC5PH541707/10.jpg",
+        "incoming/JF2SKEEC5PH541707/11.jpg",
+        "incoming/JF2SKEEC5PH541707/12.jpg",
+        "incoming/JF2SKEEC5PH541707/13.jpg",
+        "incoming/JF2SKEEC5PH541707/14.jpg",
+        "incoming/JF2SKEEC5PH541707/15.jpg"
+      ],
+      "specs": {
+        "Transmission": "CVT",
+        "Drivetrain": "AWD",
+        "Factory tire size (door label)": "225/60R17 99H on 17x7J rims front and rear"
+      },
+      "sold": false
     }
   ]
 }
