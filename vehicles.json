@@ -5450,6 +5450,39 @@
         "Build date": "08/2021"
       },
       "sold": false
+    },
+    {
+      "vin": "4S4BTHPD8P3181862",
+      "slug": "os8a8m7ixsge",
+      "year": 2023,
+      "make": "Subaru",
+      "model": "Outback",
+      "km": 48741,
+      "photos": [
+        "incoming/4S4BTHPD8P3181862/1.jpg",
+        "incoming/4S4BTHPD8P3181862/2.jpg",
+        "incoming/4S4BTHPD8P3181862/3.jpg",
+        "incoming/4S4BTHPD8P3181862/4.jpg",
+        "incoming/4S4BTHPD8P3181862/5.jpg",
+        "incoming/4S4BTHPD8P3181862/6.jpg",
+        "incoming/4S4BTHPD8P3181862/7.jpg",
+        "incoming/4S4BTHPD8P3181862/8.jpg",
+        "incoming/4S4BTHPD8P3181862/9.jpg",
+        "incoming/4S4BTHPD8P3181862/10.jpg",
+        "incoming/4S4BTHPD8P3181862/11.jpg",
+        "incoming/4S4BTHPD8P3181862/12.jpg",
+        "incoming/4S4BTHPD8P3181862/13.jpg",
+        "incoming/4S4BTHPD8P3181862/14.jpg",
+        "incoming/4S4BTHPD8P3181862/15.jpg"
+      ],
+      "specs": {
+        "Body": "SUV, 4-door",
+        "Transmission": "CVT",
+        "Drivetrain": "AWD",
+        "Factory tire size (door label)": "225/60R18 100H on 18x7J rims front and rear",
+        "Build date": "02/2023"
+      },
+      "sold": false
     }
   ]
 }
