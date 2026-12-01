@@ -5343,7 +5343,25 @@
     "Factory tire size (door label)": "225/65R17 102H on 17x7J rims front and rear",
     "Build date": "05/2023"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 18, 2026",
+    "Last reported odometer": "80,178 km (Oct 9, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Oct 9, 2026: Fix Auto St. Stephen, 80,178 km, vehicle serviced",
+     "5 service records in total reported"
+    ],
+    "VHR #": "74261276",
+    "pdf": "incoming/4S4BTDEC9R3110904/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/4S4BTDEC9R3110904/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2SKEEC5PH541707",
@@ -5374,7 +5392,25 @@
     "Drivetrain": "AWD",
     "Factory tire size (door label)": "225/60R17 99H on 17x7J rims front and rear"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "47,659 km (Oct 29, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Oct 29, 2026: Fox Subaru, Fredericton NB, 47,659 km, vehicle serviced",
+     "5 service records in total reported"
+    ],
+    "VHR #": "74252098",
+    "pdf": "incoming/JF2SKEEC5PH541707/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2SKEEC5PH541707/build_sheet.pdf"
+   }
   },
   {
    "vin": "2FMPK4J9XHBC46363",
@@ -5412,7 +5448,25 @@
     "Factory tire size (door label)": "P245/60R18 104H on 18x8.0J rims front and rear",
     "Build date": "08/2017"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 18, 2026",
+    "Last reported odometer": "125,418 km (Sep 22, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "Nova Scotia, then New Brunswick, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported in NS)",
+    "Open recalls": "2 open: 25S87 Rear Brake Flexible Hose Inspection (Aug 25, 2025); 25S89 Rear-View Camera Inspection (Sep 8, 2025)",
+    "records": [
+     "Sep 22, 2026: NAPAPRO Ultimate Auto, 125,418 km, vehicle serviced",
+     "12 service records in total reported"
+    ],
+    "VHR #": "74261223",
+    "pdf": "incoming/2FMPK4J9XHBC46363/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/2FMPK4J9XHBC46363/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2GTHNC6MH393602",
@@ -5449,7 +5503,25 @@
     "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
     "Build date": "08/2021"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "106,640 km (Dec 15, 2025)",
+    "Accidents/damage": "1 damage record: Mar 20, 2023, Fredericton NB, estimate $1,908.15, claim $1,908.00 (Other Damage)",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Dec 15, 2025: Fox Subaru, Fredericton NB, 106,640 km, vehicle serviced",
+     "18 service records in total reported"
+    ],
+    "VHR #": "74243235",
+    "pdf": "incoming/JF2GTHNC6MH393602/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2GTHNC6MH393602/build_sheet.pdf"
+   }
   },
   {
    "vin": "4S4BTHPD8P3181862",
@@ -5482,7 +5554,25 @@
     "Factory tire size (door label)": "225/60R18 100H on 18x7J rims front and rear",
     "Build date": "02/2023"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "48,568 km (Oct 27, 2026)",
+    "Accidents/damage": "2 damage records: Feb 17, 2025, Fredericton NB, estimate $1,627.19; Feb 18, 2025, NB, claim $1,262.00 (Unknown)",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Oct 27, 2026: Fox Subaru, Fredericton NB, 48,568 km, vehicle serviced",
+     "9 service records in total reported"
+    ],
+    "VHR #": "74246512",
+    "pdf": "incoming/4S4BTHPD8P3181862/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/4S4BTHPD8P3181862/build_sheet.pdf"
+   }
   },
   {
    "vin": "KL77LJE21RC172617",
@@ -5516,7 +5606,25 @@
     "Factory tire size (door label)": "245/45R19 H on 19x8J rims front and rear",
     "Build date": "11/2023"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "October 29, 2026",
+    "Last reported odometer": "51,868 km",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported in NB)",
+    "Open recalls": "None",
+    "records": [
+     "Jun 11, 2026: Fox Chevrolet Cadillac Ltd, Fredericton NB, 51,868 km, vehicle serviced",
+     "6 service records in total reported"
+    ],
+    "VHR #": "73828859",
+    "pdf": "incoming/KL77LJE21RC172617/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/KL77LJE21RC172617/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2GTAAC4KH253199",
@@ -5550,7 +5658,25 @@
     "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
     "Build date": "10/2018"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "64,895 km (Nov 2, 2023)",
+    "Accidents/damage": "1 damage record: Oct 29, 2019, Halifax NS, right rear side, estimate $3,326.13, claim $2,826.00 (Collision)",
+    "Registration": "Nova Scotia (Sold, then Normal branding), then New Brunswick (Normal branding); no U.S. history",
+    "Owners": "2 (NS first owner, then new owner)",
+    "Open recalls": "None",
+    "records": [
+     "Nov 2, 2023: Coast Tire & Auto Service, 64,895 km, vehicle serviced",
+     "15 service records in total reported"
+    ],
+    "VHR #": "74255154",
+    "pdf": "incoming/JF2GTAAC4KH253199/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2GTAAC4KH253199/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2GUABCXRH350977",
@@ -5584,7 +5710,25 @@
     "Factory tire size (door label)": "225/60R17 on 17x7J rims front and rear",
     "Build date": "01/2024"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "11,644 km (Jul 29, 2024)",
+    "Accidents/damage": "1 damage record: May 6, 2024, Clair NB, estimate $2,757.72, claim $2,758.00 (Unknown)",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Jul 29, 2024: Fox Subaru, Fredericton NB, 11,644 km, vehicle serviced",
+     "2 service records in total reported"
+    ],
+    "VHR #": "74243668",
+    "pdf": "incoming/JF2GUABCXRH350977/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2GUABCXRH350977/build_sheet.pdf"
+   }
   },
   {
    "vin": "1FMJK2A85REA45378",
@@ -5712,7 +5856,25 @@
     "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
     "Build date": "06/2022"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "160,724 km (Aug 26, 2026)",
+    "Accidents/damage": "1 damage record: Oct 1, 2023, Nerepis NB, estimate $3,064.39, claim $1,781.00 (Unknown)",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "2 (first owner Saint John NB, then new owner)",
+    "Open recalls": "None",
+    "records": [
+     "Aug 26, 2026: Fox Subaru, Fredericton NB, 160,724 km, vehicle serviced",
+     "2 service records in total reported"
+    ],
+    "VHR #": "74548925",
+    "pdf": "incoming/JF2GTAPC8PH210841/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2GTAPC8PH210841/build_sheet.pdf"
+   }
   }
  ]
 }
