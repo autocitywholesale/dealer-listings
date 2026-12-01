@@ -5517,6 +5517,40 @@
         "Build date": "11/2023"
       },
       "sold": false
+    },
+    {
+      "vin": "JF2GTAAC4KH253199",
+      "slug": "92ssa7gdn1u6",
+      "year": 2019,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "km": 127381,
+      "photos": [
+        "incoming/JF2GTAAC4KH253199/1.jpg",
+        "incoming/JF2GTAAC4KH253199/2.jpg",
+        "incoming/JF2GTAAC4KH253199/3.jpg",
+        "incoming/JF2GTAAC4KH253199/4.jpg",
+        "incoming/JF2GTAAC4KH253199/5.jpg",
+        "incoming/JF2GTAAC4KH253199/6.jpg",
+        "incoming/JF2GTAAC4KH253199/7.jpg",
+        "incoming/JF2GTAAC4KH253199/8.jpg",
+        "incoming/JF2GTAAC4KH253199/9.jpg",
+        "incoming/JF2GTAAC4KH253199/10.jpg",
+        "incoming/JF2GTAAC4KH253199/11.jpg",
+        "incoming/JF2GTAAC4KH253199/12.jpg",
+        "incoming/JF2GTAAC4KH253199/13.jpg",
+        "incoming/JF2GTAAC4KH253199/14.jpg",
+        "incoming/JF2GTAAC4KH253199/15.jpg"
+      ],
+      "specs": {
+        "Body": "SUV, 5-door",
+        "Engine": "2.0L 4-cylinder, gasoline",
+        "Transmission": "CVT",
+        "Drivetrain": "AWD",
+        "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
+        "Build date": "10/2018"
+      },
+      "sold": false
     }
   ]
 }
