@@ -5679,6 +5679,40 @@
     "incoming/1FMJK2A85REA45378/eblock/27.jpg",
     "incoming/1FMJK2A85REA45378/eblock/35.jpg"
    ]
+  },
+  {
+   "vin": "JF2GTAPC8PH210841",
+   "slug": "kiho5bu3cubm",
+   "year": 2023,
+   "make": "Subaru",
+   "model": "Crosstrek",
+   "km": 169430,
+   "photos": [
+    "incoming/JF2GTAPC8PH210841/1.jpg",
+    "incoming/JF2GTAPC8PH210841/2.jpg",
+    "incoming/JF2GTAPC8PH210841/3.jpg",
+    "incoming/JF2GTAPC8PH210841/4.jpg",
+    "incoming/JF2GTAPC8PH210841/5.jpg",
+    "incoming/JF2GTAPC8PH210841/6.jpg",
+    "incoming/JF2GTAPC8PH210841/7.jpg",
+    "incoming/JF2GTAPC8PH210841/8.jpg",
+    "incoming/JF2GTAPC8PH210841/9.jpg",
+    "incoming/JF2GTAPC8PH210841/10.jpg",
+    "incoming/JF2GTAPC8PH210841/11.jpg",
+    "incoming/JF2GTAPC8PH210841/12.jpg",
+    "incoming/JF2GTAPC8PH210841/13.jpg",
+    "incoming/JF2GTAPC8PH210841/14.jpg",
+    "incoming/JF2GTAPC8PH210841/15.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "2.0L 4-cylinder, gasoline",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
+    "Build date": "06/2022"
+   },
+   "sold": false
   }
  ]
 }
