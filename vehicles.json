@@ -5609,7 +5609,21 @@
     "spec_sheet": true,
     "pdf": "incoming/1FMJK2A85REA45378/build_sheet.pdf"
    },
-   "notes": "Carfax to follow. Condition grade 88/100. Parking sensor fault (message on the cluster). Damage noted on the door sills, bumper, glass, body panels, liftgate and a side mirror (see photos). 275/55R20 tires, tread 13/32, 11/32, 9/32 and 9/32. OBD-II: no codes found. Cluster shows 61,028.3 km. Factory window sticker is not available; a VIN-decode spec sheet is attached instead.",
+   "carfax": {
+    "VHR #": "74551327",
+    "Report date": "December 1, 2026",
+    "Last reported odometer": "52,045 km (Mar 16, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "Québec, Normal branding; no U.S. history; previous use commercial",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Mar 16, 2026: Circuit Ford, Montreal-Nord QC, 52,045 km, vehicle serviced"
+    ],
+    "url": "https://vhr.carfax.ca/?id=iiQWueAQcxkg5Y61JyZmpKxgAKMp%2BgPt",
+    "pdf": "incoming/1FMJK2A85REA45378/carfax.pdf"
+   },
+   "notes": "Condition grade 88/100. Parking sensor fault (message on the cluster). Damage noted on the door sills, bumper, glass, body panels, liftgate and a side mirror (see photos). 275/55R20 tires, tread 13/32, 11/32, 9/32 and 9/32. OBD-II: no codes found. Cluster shows 61,028.3 km. Factory window sticker is not available; a VIN-decode spec sheet is attached instead.",
    "sold": false,
    "photos": [
     "incoming/1FMJK2A85REA45378/eblock/13.jpg",
