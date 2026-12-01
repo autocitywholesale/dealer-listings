@@ -3039,7 +3039,11 @@
     "VHR #": "73453922",
     "pdf": "incoming/1FTFW1EF3CFA62750/carfax.pdf"
    },
-   "sold": false
+   "sold": false,
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1FTFW1EF3CFA62750/build_sheet.pdf"
+   }
   },
   {
    "vin": "1FM5K8HC5PGB65956",
@@ -3472,6 +3476,10 @@
     "VHR #": "73746893",
     "url": "https://vhr.carfax.ca/?id=KzLcxJK4Gj25nmnCWC0%2BOVi7zZSPUYNc",
     "pdf": "incoming/KL8CD6SA2NC004415/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/KL8CD6SA2NC004415/build_sheet.pdf"
    }
   },
   {
@@ -3522,6 +3530,10 @@
     "VHR #": "73713333",
     "url": "https://vhr.carfax.ca/?id=plHmIR9IQzyrJnzKIWjVRIAimuyTkaSA",
     "pdf": "incoming/1FADP3K26GL210162/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1FADP3K26GL210162/build_sheet.pdf"
    }
   },
   {
@@ -3625,6 +3637,10 @@
     "VHR #": "74248962",
     "url": "https://vhr.carfax.ca/?id=TtsJC67rP58oB4ImfOojSeuGYkvg2Rf4",
     "pdf": "incoming/4S4GUHU67R3718393/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/4S4GUHU67R3718393/build_sheet.pdf"
    }
   },
   {
@@ -3866,6 +3882,10 @@
     ],
     "url": "https://vhr.carfax.ca/?id=y8Qd3R3%2BOuXbBwyaCyWaAhEy5%2FJfd85L",
     "pdf": "incoming/1FM5K8FH8KGA17744/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1FM5K8FH8KGA17744/build_sheet.pdf"
    }
   },
   {
@@ -4542,7 +4562,11 @@
     "VHR #": "74262516",
     "pdf": "incoming/KM8J3CA27HU309901/carfax.pdf"
    },
-   "sold": false
+   "sold": false,
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/KM8J3CA27HU309901/build_sheet.pdf"
+   }
   },
   {
    "vin": "KM8J23A4XLU263896",
@@ -4644,7 +4668,11 @@
     "VHR #": "73415976",
     "pdf": "incoming/4S4BTDNC7R3154724/carfax.pdf"
    },
-   "sold": false
+   "sold": false,
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/4S4BTDNC7R3154724/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2SJCBC9GG482369",
