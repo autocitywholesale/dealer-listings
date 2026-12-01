@@ -5551,6 +5551,40 @@
         "Build date": "10/2018"
       },
       "sold": false
+    },
+    {
+      "vin": "JF2GUABCXRH350977",
+      "slug": "rcv4gaojmxez",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "km": 72217,
+      "photos": [
+        "incoming/JF2GUABCXRH350977/1.jpg",
+        "incoming/JF2GUABCXRH350977/2.jpg",
+        "incoming/JF2GUABCXRH350977/3.jpg",
+        "incoming/JF2GUABCXRH350977/4.jpg",
+        "incoming/JF2GUABCXRH350977/5.jpg",
+        "incoming/JF2GUABCXRH350977/6.jpg",
+        "incoming/JF2GUABCXRH350977/7.jpg",
+        "incoming/JF2GUABCXRH350977/8.jpg",
+        "incoming/JF2GUABCXRH350977/9.jpg",
+        "incoming/JF2GUABCXRH350977/10.jpg",
+        "incoming/JF2GUABCXRH350977/11.jpg",
+        "incoming/JF2GUABCXRH350977/12.jpg",
+        "incoming/JF2GUABCXRH350977/13.jpg",
+        "incoming/JF2GUABCXRH350977/14.jpg",
+        "incoming/JF2GUABCXRH350977/15.jpg"
+      ],
+      "specs": {
+        "Body": "SUV, 5-door",
+        "Engine": "2.0L 4-cylinder, gasoline",
+        "Transmission": "CVT",
+        "Drivetrain": "AWD",
+        "Factory tire size (door label)": "225/60R17 on 17x7J rims front and rear",
+        "Build date": "01/2024"
+      },
+      "sold": false
     }
   ]
 }
