@@ -1,5 +1,6 @@
 # Auto City Fredericton – dealer-to-dealer listings
 Live: https://autocitywholesale.github.io/dealer-listings/ (GitHub Pages, repo https://github.com/autocitywholesale/dealer-listings; every push to `main` builds via `.github/workflows/pages.yml`).
+Static files in `media/` are copied into the Pages site as `/media/` (for example promo videos hosted for the retail website). They are not listing pages.
 Optional preview: https://autocity-fredericton-dealers.surge.sh (surge.sh; account autocityfredericton+surge@mail.grokbot.com, logged in on this box).
 
 ## Private links (important)

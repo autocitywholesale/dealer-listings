@@ -158,6 +158,12 @@ def build():
     # Home + 404: branded, no car list, no links. Nothing else (no sitemap/feed/vehicles.json) is published.
     open(os.path.join(DIST, "index.html"), "w").write(page(DEALER["name"] + " – Private Listings", HOME))
     open(os.path.join(DIST, "404.html"), "w").write(page(DEALER["name"], '<div class="empty"><h2>Listing not found</h2><p>This link is not available. Please check with the person who sent it.</p></div>', BASE))
+    # Copy optional static media/ (promo videos, etc.) into the Pages output as /media/.
+    media_src = os.path.join(ROOT, "media")
+    if os.path.isdir(media_src):
+        def _ignore_media(_dir, names):
+            return [n for n in names if n.startswith(".") or n == "__pycache__"]
+        shutil.copytree(media_src, os.path.join(DIST, "media"), ignore=_ignore_media)
     print(f"Built {len(vs)} vehicle(s) into {DIST}")
     for v in vs: print(f"  SHARE URL  {title(v)} ({v['vin']}): {share_url(v)}")
 if __name__ == "__main__":
