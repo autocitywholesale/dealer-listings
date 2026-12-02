@@ -5903,6 +5903,40 @@
     "spec_sheet": true,
     "pdf": "incoming/JF2GTAPC8PH210841/build_sheet.pdf"
    }
+  },
+  {
+   "vin": "JF2SKEXC4LH512710",
+   "slug": "1zmko2730ibb",
+   "year": 2020,
+   "make": "Subaru",
+   "model": "Forester",
+   "km": 63835,
+   "photos": [
+    "incoming/JF2SKEXC4LH512710/1.jpg",
+    "incoming/JF2SKEXC4LH512710/2.jpg",
+    "incoming/JF2SKEXC4LH512710/3.jpg",
+    "incoming/JF2SKEXC4LH512710/4.jpg",
+    "incoming/JF2SKEXC4LH512710/5.jpg",
+    "incoming/JF2SKEXC4LH512710/6.jpg",
+    "incoming/JF2SKEXC4LH512710/7.jpg",
+    "incoming/JF2SKEXC4LH512710/8.jpg",
+    "incoming/JF2SKEXC4LH512710/9.jpg",
+    "incoming/JF2SKEXC4LH512710/10.jpg",
+    "incoming/JF2SKEXC4LH512710/11.jpg",
+    "incoming/JF2SKEXC4LH512710/12.jpg",
+    "incoming/JF2SKEXC4LH512710/13.jpg",
+    "incoming/JF2SKEXC4LH512710/14.jpg",
+    "incoming/JF2SKEXC4LH512710/15.jpg",
+    "incoming/JF2SKEXC4LH512710/16.jpg"
+   ],
+   "specs": {
+    "Body": "SUV",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
+    "Build date": "01/2020"
+   },
+   "sold": false
   }
  ]
 }
