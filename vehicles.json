@@ -6166,6 +6166,34 @@
     "Build date": "10/2018"
    },
    "sold": false
+  },
+  {
+   "vin": "1FADP3F24FL352096",
+   "slug": "5h52ibr15peu",
+   "year": 2015,
+   "make": "Ford",
+   "model": "Focus",
+   "km": 205802,
+   "photos": [
+    "incoming/1FADP3F24FL352096/1.jpg",
+    "incoming/1FADP3F24FL352096/2.jpg",
+    "incoming/1FADP3F24FL352096/3.jpg",
+    "incoming/1FADP3F24FL352096/4.jpg",
+    "incoming/1FADP3F24FL352096/5.jpg",
+    "incoming/1FADP3F24FL352096/6.jpg",
+    "incoming/1FADP3F24FL352096/7.jpg",
+    "incoming/1FADP3F24FL352096/8.jpg",
+    "incoming/1FADP3F24FL352096/9.jpg",
+    "incoming/1FADP3F24FL352096/10.jpg",
+    "incoming/1FADP3F24FL352096/11.jpg",
+    "incoming/1FADP3F24FL352096/12.jpg",
+    "incoming/1FADP3F24FL352096/13.jpg"
+   ],
+   "specs": {
+    "Body": "Sedan, 4-door",
+    "Engine": "2.0L 4-cylinder, gasoline"
+   },
+   "sold": false
   }
  ]
 }
