@@ -6101,6 +6101,40 @@
     "Build date": "11/2016"
    },
    "sold": false
+  },
+  {
+   "vin": "JF2SJEJC1JG522545",
+   "slug": "myvy1pe0bzk1",
+   "year": 2018,
+   "make": "Subaru",
+   "model": "Forester",
+   "km": 153731,
+   "photos": [
+    "incoming/JF2SJEJC1JG522545/1.jpg",
+    "incoming/JF2SJEJC1JG522545/2.jpg",
+    "incoming/JF2SJEJC1JG522545/3.jpg",
+    "incoming/JF2SJEJC1JG522545/4.jpg",
+    "incoming/JF2SJEJC1JG522545/5.jpg",
+    "incoming/JF2SJEJC1JG522545/6.jpg",
+    "incoming/JF2SJEJC1JG522545/7.jpg",
+    "incoming/JF2SJEJC1JG522545/8.jpg",
+    "incoming/JF2SJEJC1JG522545/9.jpg",
+    "incoming/JF2SJEJC1JG522545/10.jpg",
+    "incoming/JF2SJEJC1JG522545/11.jpg",
+    "incoming/JF2SJEJC1JG522545/12.jpg",
+    "incoming/JF2SJEJC1JG522545/13.jpg",
+    "incoming/JF2SJEJC1JG522545/14.jpg",
+    "incoming/JF2SJEJC1JG522545/15.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Engine": "2.5L 4-cylinder, gasoline, naturally aspirated (C5)",
+    "Transmission": "6-speed manual",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
+    "Build date": "11/2017"
+   },
+   "sold": false
   }
  ]
 }
