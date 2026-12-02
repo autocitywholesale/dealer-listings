@@ -6067,6 +6067,40 @@
     "Drivetrain": "4WD"
    },
    "sold": false
+  },
+  {
+   "vin": "JA4AJ4AW9HZ603865",
+   "slug": "1vr7ju8142qz",
+   "year": 2017,
+   "make": "Mitsubishi",
+   "model": "RVR",
+   "km": 125897,
+   "photos": [
+    "incoming/JA4AJ4AW9HZ603865/1.jpg",
+    "incoming/JA4AJ4AW9HZ603865/2.jpg",
+    "incoming/JA4AJ4AW9HZ603865/3.jpg",
+    "incoming/JA4AJ4AW9HZ603865/4.jpg",
+    "incoming/JA4AJ4AW9HZ603865/5.jpg",
+    "incoming/JA4AJ4AW9HZ603865/6.jpg",
+    "incoming/JA4AJ4AW9HZ603865/7.jpg",
+    "incoming/JA4AJ4AW9HZ603865/8.jpg",
+    "incoming/JA4AJ4AW9HZ603865/9.jpg",
+    "incoming/JA4AJ4AW9HZ603865/10.jpg",
+    "incoming/JA4AJ4AW9HZ603865/11.jpg",
+    "incoming/JA4AJ4AW9HZ603865/12.jpg",
+    "incoming/JA4AJ4AW9HZ603865/13.jpg",
+    "incoming/JA4AJ4AW9HZ603865/14.jpg",
+    "incoming/JA4AJ4AW9HZ603865/15.jpg",
+    "incoming/JA4AJ4AW9HZ603865/16.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "2.4L, gasoline (2.4 DOHC MIVEC)",
+    "Drivetrain": "4WD",
+    "Factory tire size (door label)": "P225/55R18 on 18x7.0J rims",
+    "Build date": "11/2016"
+   },
+   "sold": false
   }
  ]
 }
