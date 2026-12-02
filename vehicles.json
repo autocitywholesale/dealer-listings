@@ -6036,6 +6036,37 @@
     "Build date": "05/2024"
    },
    "sold": false
+  },
+  {
+   "vin": "3C6UR5CL0LG173633",
+   "slug": "2e66d4n3ibl3",
+   "year": 2020,
+   "make": "Ram",
+   "model": "2500",
+   "km": 229935,
+   "photos": [
+    "incoming/3C6UR5CL0LG173633/1.jpg",
+    "incoming/3C6UR5CL0LG173633/2.jpg",
+    "incoming/3C6UR5CL0LG173633/3.jpg",
+    "incoming/3C6UR5CL0LG173633/4.jpg",
+    "incoming/3C6UR5CL0LG173633/5.jpg",
+    "incoming/3C6UR5CL0LG173633/6.jpg",
+    "incoming/3C6UR5CL0LG173633/7.jpg",
+    "incoming/3C6UR5CL0LG173633/8.jpg",
+    "incoming/3C6UR5CL0LG173633/9.jpg",
+    "incoming/3C6UR5CL0LG173633/10.jpg",
+    "incoming/3C6UR5CL0LG173633/11.jpg",
+    "incoming/3C6UR5CL0LG173633/12.jpg",
+    "incoming/3C6UR5CL0LG173633/13.jpg",
+    "incoming/3C6UR5CL0LG173633/14.jpg",
+    "incoming/3C6UR5CL0LG173633/15.jpg"
+   ],
+   "specs": {
+    "Body": "Crew Cab pickup",
+    "Engine": "6.7L 6-cylinder turbo diesel (Cummins)",
+    "Drivetrain": "4WD"
+   },
+   "sold": false
   }
  ]
 }
