@@ -5969,6 +5969,39 @@
     "Build date": "10/2022"
    },
    "sold": false
+  },
+  {
+   "vin": "JF2SKEUC9LH535937",
+   "slug": "x8lo0yq4ewpy",
+   "year": 2020,
+   "make": "Subaru",
+   "model": "Forester",
+   "km": 148368,
+   "photos": [
+    "incoming/JF2SKEUC9LH535937/1.jpg",
+    "incoming/JF2SKEUC9LH535937/2.jpg",
+    "incoming/JF2SKEUC9LH535937/3.jpg",
+    "incoming/JF2SKEUC9LH535937/4.jpg",
+    "incoming/JF2SKEUC9LH535937/5.jpg",
+    "incoming/JF2SKEUC9LH535937/6.jpg",
+    "incoming/JF2SKEUC9LH535937/7.jpg",
+    "incoming/JF2SKEUC9LH535937/8.jpg",
+    "incoming/JF2SKEUC9LH535937/9.jpg",
+    "incoming/JF2SKEUC9LH535937/10.jpg",
+    "incoming/JF2SKEUC9LH535937/11.jpg",
+    "incoming/JF2SKEUC9LH535937/12.jpg",
+    "incoming/JF2SKEUC9LH535937/13.jpg",
+    "incoming/JF2SKEUC9LH535937/14.jpg",
+    "incoming/JF2SKEUC9LH535937/15.jpg",
+    "incoming/JF2SKEUC9LH535937/16.jpg"
+   ],
+   "specs": {
+    "Body": "SUV",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Factory rims (door label)": "18x7J front and rear"
+   },
+   "sold": false
   }
  ]
 }
