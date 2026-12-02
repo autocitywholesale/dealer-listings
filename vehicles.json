@@ -5937,6 +5937,38 @@
     "Build date": "01/2020"
    },
    "sold": false
+  },
+  {
+   "vin": "4S4BTDECXP3122248",
+   "slug": "j2tmc4x5gs1a",
+   "year": 2023,
+   "make": "Subaru",
+   "model": "Outback",
+   "km": 214896,
+   "photos": [
+    "incoming/4S4BTDECXP3122248/1.jpg",
+    "incoming/4S4BTDECXP3122248/2.jpg",
+    "incoming/4S4BTDECXP3122248/3.jpg",
+    "incoming/4S4BTDECXP3122248/4.jpg",
+    "incoming/4S4BTDECXP3122248/5.jpg",
+    "incoming/4S4BTDECXP3122248/6.jpg",
+    "incoming/4S4BTDECXP3122248/7.jpg",
+    "incoming/4S4BTDECXP3122248/8.jpg",
+    "incoming/4S4BTDECXP3122248/9.jpg",
+    "incoming/4S4BTDECXP3122248/10.jpg",
+    "incoming/4S4BTDECXP3122248/11.jpg",
+    "incoming/4S4BTDECXP3122248/12.jpg",
+    "incoming/4S4BTDECXP3122248/13.jpg",
+    "incoming/4S4BTDECXP3122248/14.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "225/65R17 102H on 17x7J rims front and rear",
+    "Build date": "10/2022"
+   },
+   "sold": false
   }
  ]
 }
