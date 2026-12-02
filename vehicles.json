@@ -6135,6 +6135,37 @@
     "Build date": "11/2017"
    },
    "sold": false
+  },
+  {
+   "vin": "JM1DKFC74K0426560",
+   "slug": "sblinsn5j3k3",
+   "year": 2019,
+   "make": "Mazda",
+   "model": "CX-3",
+   "km": 126878,
+   "photos": [
+    "incoming/JM1DKFC74K0426560/1.jpg",
+    "incoming/JM1DKFC74K0426560/2.jpg",
+    "incoming/JM1DKFC74K0426560/3.jpg",
+    "incoming/JM1DKFC74K0426560/4.jpg",
+    "incoming/JM1DKFC74K0426560/5.jpg",
+    "incoming/JM1DKFC74K0426560/6.jpg",
+    "incoming/JM1DKFC74K0426560/7.jpg",
+    "incoming/JM1DKFC74K0426560/8.jpg",
+    "incoming/JM1DKFC74K0426560/9.jpg",
+    "incoming/JM1DKFC74K0426560/10.jpg",
+    "incoming/JM1DKFC74K0426560/11.jpg",
+    "incoming/JM1DKFC74K0426560/12.jpg",
+    "incoming/JM1DKFC74K0426560/13.jpg",
+    "incoming/JM1DKFC74K0426560/14.jpg"
+   ],
+   "specs": {
+    "Body": "Wagon, 5-door",
+    "Engine": "2.0L 4-cylinder, gasoline (PE)",
+    "Drivetrain": "4WD",
+    "Build date": "10/2018"
+   },
+   "sold": false
   }
  ]
 }
