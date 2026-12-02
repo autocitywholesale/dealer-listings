@@ -6002,6 +6002,40 @@
     "Factory rims (door label)": "18x7J front and rear"
    },
    "sold": false
+  },
+  {
+   "vin": "1GCRDEED1RZ340545",
+   "slug": "yire0kg8ew8g",
+   "year": 2024,
+   "make": "Chevrolet",
+   "model": "Silverado 1500",
+   "km": 20182,
+   "photos": [
+    "incoming/1GCRDEED1RZ340545/1.jpg",
+    "incoming/1GCRDEED1RZ340545/2.jpg",
+    "incoming/1GCRDEED1RZ340545/3.jpg",
+    "incoming/1GCRDEED1RZ340545/4.jpg",
+    "incoming/1GCRDEED1RZ340545/5.jpg",
+    "incoming/1GCRDEED1RZ340545/6.jpg",
+    "incoming/1GCRDEED1RZ340545/7.jpg",
+    "incoming/1GCRDEED1RZ340545/8.jpg",
+    "incoming/1GCRDEED1RZ340545/9.jpg",
+    "incoming/1GCRDEED1RZ340545/10.jpg",
+    "incoming/1GCRDEED1RZ340545/11.jpg",
+    "incoming/1GCRDEED1RZ340545/12.jpg",
+    "incoming/1GCRDEED1RZ340545/13.jpg",
+    "incoming/1GCRDEED1RZ340545/14.jpg",
+    "incoming/1GCRDEED1RZ340545/15.jpg",
+    "incoming/1GCRDEED1RZ340545/16.jpg"
+   ],
+   "specs": {
+    "Body": "Pickup",
+    "Engine": "5.3L 8-cylinder, gasoline (L84)",
+    "Drivetrain": "4WD",
+    "Factory tire size (door label)": "275/60R20 S on 20x9J front and rear, spare 255/80R17 S on 17x8J",
+    "Build date": "05/2024"
+   },
+   "sold": false
   }
  ]
 }
