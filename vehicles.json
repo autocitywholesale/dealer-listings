@@ -6226,6 +6226,41 @@
     "Build date": "01/2017"
    },
    "sold": false
+  },
+  {
+   "vin": "JM1BN1L70H1109282",
+   "slug": "bmwe8uo7lgap",
+   "year": 2017,
+   "make": "Mazda",
+   "model": "Mazda3",
+   "km": 72841,
+   "photos": [
+    "incoming/JM1BN1L70H1109282/1.jpg",
+    "incoming/JM1BN1L70H1109282/2.jpg",
+    "incoming/JM1BN1L70H1109282/3.jpg",
+    "incoming/JM1BN1L70H1109282/4.jpg",
+    "incoming/JM1BN1L70H1109282/5.jpg",
+    "incoming/JM1BN1L70H1109282/6.jpg",
+    "incoming/JM1BN1L70H1109282/7.jpg",
+    "incoming/JM1BN1L70H1109282/8.jpg",
+    "incoming/JM1BN1L70H1109282/9.jpg",
+    "incoming/JM1BN1L70H1109282/10.jpg",
+    "incoming/JM1BN1L70H1109282/11.jpg",
+    "incoming/JM1BN1L70H1109282/12.jpg",
+    "incoming/JM1BN1L70H1109282/13.jpg",
+    "incoming/JM1BN1L70H1109282/14.jpg",
+    "incoming/JM1BN1L70H1109282/15.jpg",
+    "incoming/JM1BN1L70H1109282/16.jpg",
+    "incoming/JM1BN1L70H1109282/17.jpg"
+   ],
+   "specs": {
+    "Body": "Hatchback, 5-door",
+    "Engine": "2.0L 4-cylinder, gasoline (PE)",
+    "Transmission": "6-speed automatic",
+    "Drivetrain": "FWD",
+    "Build date": "09/2016"
+   },
+   "sold": false
   }
  ]
 }
