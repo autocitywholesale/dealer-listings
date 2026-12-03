@@ -6377,7 +6377,7 @@
     "Body": "Sedan, 4-door",
     "Engine": "2.0L 4-cylinder, gasoline"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "96,281 km (Jun 16, 2022)",
