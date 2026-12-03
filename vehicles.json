@@ -5936,7 +5936,25 @@
     "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
     "Build date": "01/2020"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "41,296 km (Oct 8, 2024)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Sep 2020)",
+    "Open recalls": "None",
+    "records": [
+     "Oct 8, 2024: Subaru of Moncton, Moncton NB, 41,296 km, vehicle serviced",
+     "1 service record in total reported"
+    ],
+    "VHR #": "74548966",
+    "pdf": "incoming/JF2SKEXC4LH512710/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2SKEXC4LH512710/build_sheet.pdf"
+   }
   },
   {
    "vin": "4S4BTDECXP3122248",
@@ -5968,7 +5986,25 @@
     "Factory tire size (door label)": "225/65R17 102H on 17x7J rims front and rear",
     "Build date": "10/2022"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "99,395 km (Sep 20, 2024)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history; loan/lien reported on Nov 9, 2022 registration",
+    "Owners": "1 (first owner reported Nov 2022)",
+    "Open recalls": "None",
+    "records": [
+     "Sep 20, 2024: Speedy Auto Service, Fredericton NB, 99,395 km, oil and filter changed",
+     "4 service records in total reported"
+    ],
+    "VHR #": "74548877",
+    "pdf": "incoming/4S4BTDECXP3122248/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/4S4BTDECXP3122248/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2SKEUC9LH535937",
@@ -6001,7 +6037,25 @@
     "Drivetrain": "AWD",
     "Factory rims (door label)": "18x7J front and rear"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "145,805 km (Oct 19, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Aug 2020)",
+    "Open recalls": "None",
+    "records": [
+     "Oct 19, 2026: Subaru of Moncton, Moncton NB, 145,805 km, airbag system checked",
+     "19 service records in total reported"
+    ],
+    "VHR #": "74545109",
+    "pdf": "incoming/JF2SKEUC9LH535937/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2SKEUC9LH535937/build_sheet.pdf"
+   }
   },
   {
    "vin": "1GCRDEED1RZ340545",
@@ -6035,7 +6089,25 @@
     "Factory tire size (door label)": "275/60R20 S on 20x9J front and rear, spare 255/80R17 S on 17x8J",
     "Build date": "05/2024"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "19,908 km (Nov 5, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Dec 2024)",
+    "Open recalls": "None",
+    "records": [
+     "Nov 5, 2026: Fox Chevrolet Cadillac Ltd, Fredericton NB, 19,908 km, body computer/module reprogrammed, oil and filter changed",
+     "4 service records in total reported"
+    ],
+    "VHR #": "74528010",
+    "pdf": "incoming/1GCRDEED1RZ340545/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1GCRDEED1RZ340545/build_sheet.pdf"
+   }
   },
   {
    "vin": "3C6UR5CL0LG173633",
@@ -6066,7 +6138,47 @@
     "Engine": "6.7L 6-cylinder turbo diesel (Cummins)",
     "Drivetrain": "4WD"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "203,000 km (Mar 13, 2026)",
+    "Accidents/damage": "1 claim: Mar 7, 2026, Guelph, Ontario, collision, $16,831.00",
+    "Registration": "Prince Edward Island only, Normal branding; no U.S. history",
+    "Owners": "4 (first owner reported May 2020; previous use commercial)",
+    "Open recalls": "None",
+    "records": [
+     "Aug 21, 2023: Summerside Chrysler Dodge Ltd, Summerside PE, 127,185 km, oil and filter changed",
+     "14 service records in total reported"
+    ],
+    "VHR #": "74527951",
+    "pdf": "incoming/3C6UR5CL0LG173633/carfax.pdf"
+   },
+   "build_sheet": {
+    "msrp": 76480,
+    "packages": [
+     "Customer Preferred Package 2HA",
+     "Snow Chief Group ($900): 220-amp alternator, anti-spin differential rear axle, instrument panel-mounted auxiliary switches, clearance lamps, LT275/70R18E OWL on-/off-road tires, transfer case skid plate",
+     "5th Wheel & Gooseneck Towing Prep Group ($500)",
+     "Chrome Appearance Group ($1,095): matte black mesh/bright grille, bright grille surround, 18x8-inch chrome-clad steel wheels, 18-inch steel spare wheel",
+     "Tradesman Level 2 Equipment Group ($700): cloth front 40/20/40 split bench seat, carpet floor covering, rear window defroster, SiriusXM satellite radio with 1-year subscription"
+    ],
+    "options": [
+     "Base price $59,095",
+     "Billet Silver Metallic $245",
+     "Front and rear all-weather floor mats $200",
+     "6-speed automatic transmission $2,155",
+     "Electronic shift-on-the-fly transfer case $200",
+     "6.7L Cummins I-6 turbocharged diesel engine $7,295 (tow hooks)",
+     "LED bed lighting $100",
+     "Black tubular side steps $700",
+     "Uconnect 4 with 8.4-inch display $375 (3.5-inch full-colour in-cluster display, Google Android Auto, Apple CarPlay capable)",
+     "Trailer Brake Control $375",
+     "Spray-in bedliner $550",
+     "Federal A/C Excise Tax $100",
+     "Destination Charge $1,895"
+    ],
+    "pdf": "incoming/3C6UR5CL0LG173633/build_sheet.pdf"
+   }
   },
   {
    "vin": "JA4AJ4AW9HZ603865",
@@ -6100,7 +6212,25 @@
     "Factory tire size (door label)": "P225/55R18 on 18x7.0J rims",
     "Build date": "11/2016"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "122,263 km (Jul 21, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Apr 2017)",
+    "Open recalls": "None",
+    "records": [
+     "Jul 21, 2026: Fredericton Mitsubishi, Fredericton NB, 122,263 km, oil and filter changed",
+     "17 service records in total reported"
+    ],
+    "VHR #": "74536173",
+    "pdf": "incoming/JA4AJ4AW9HZ603865/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JA4AJ4AW9HZ603865/build_sheet.pdf"
+   }
   },
   {
    "vin": "JF2SJEJC1JG522545",
@@ -6134,7 +6264,25 @@
     "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
     "Build date": "11/2017"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "144,709 km (May 14, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported May 2018)",
+    "Open recalls": "None",
+    "records": [
+     "May 14, 2026: Fox Subaru, Fredericton NB, 144,709 km, maintenance inspection completed, brakes serviced",
+     "32 service records in total reported"
+    ],
+    "VHR #": "74548981",
+    "pdf": "incoming/JF2SJEJC1JG522545/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2SJEJC1JG522545/build_sheet.pdf"
+   }
   },
   {
    "vin": "JM1DKFC74K0426560",
@@ -6165,7 +6313,25 @@
     "Drivetrain": "4WD",
     "Build date": "10/2018"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 18, 2026",
+    "Last reported odometer": "63,585 km (Nov 15, 2022)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported May 2019)",
+    "Open recalls": "1 open: Recall #6023G, 2014-2018 Mazda3 / 2016-2021 CX-3 - Rear Camera Display, issued Jul 14, 2023",
+    "records": [
+     "Nov 15, 2022: Fredericton Mazda, Fredericton NB, 63,585 km, vehicle serviced",
+     "12 service records in total reported"
+    ],
+    "VHR #": "74260639",
+    "pdf": "incoming/JM1DKFC74K0426560/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JM1DKFC74K0426560/build_sheet.pdf"
+   }
   },
   {
    "vin": "1FADP3F24FL352096",
@@ -6193,7 +6359,25 @@
     "Body": "Sedan, 4-door",
     "Engine": "2.0L 4-cylinder, gasoline"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "96,281 km (Jun 16, 2022)",
+    "Accidents/damage": "1 claim: Apr 24, 2018, New Brunswick, collision left front, $2,067.00",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Dec 2015)",
+    "Open recalls": "None",
+    "records": [
+     "Jun 16, 2022: Downey Ford Saint John, Saint John NB, 96,281 km, front brake rotor(s) replaced",
+     "19 service records in total reported"
+    ],
+    "VHR #": "74549003",
+    "pdf": "incoming/1FADP3F24FL352096/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1FADP3F24FL352096/build_sheet.pdf"
+   }
   },
   {
    "vin": "3VWL17AJ7HM309531",
@@ -6225,7 +6409,25 @@
     "Drivetrain": "FWD",
     "Build date": "01/2017"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "145,345 km (Feb 8, 2023)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "Ontario then New Brunswick, Normal branding; U.S. history (Florida, Tennessee)",
+    "Owners": "1 (first owner reported Jul 2017)",
+    "Open recalls": "None",
+    "records": [
+     "Feb 8, 2023: Fredericton Volkswagen, Fredericton NB, 145,345 km, maintenance inspection completed",
+     "13 service records in total reported"
+    ],
+    "VHR #": "74548977",
+    "pdf": "incoming/3VWL17AJ7HM309531/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/3VWL17AJ7HM309531/build_sheet.pdf"
+   }
   },
   {
    "vin": "JM1BN1L70H1109282",
@@ -6260,7 +6462,25 @@
     "Drivetrain": "FWD",
     "Build date": "09/2016"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "71,838 km (Sep 23, 2026)",
+    "Accidents/damage": "3 claims: Oct 4, 2017, Fredericton NB, collision, $2,173.00; Mar 10, 2023, Fredericton NB, collision $0.00 and other damage $2,795.00; Dec 24, 2025, Fredericton NB, other damage $5,425.00",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Jan 2017)",
+    "Open recalls": "None",
+    "records": [
+     "Sep 23, 2026: Fredericton Mazda, Fredericton NB, 71,838 km, vehicle serviced",
+     "18 service records in total reported"
+    ],
+    "VHR #": "74548950",
+    "pdf": "incoming/JM1BN1L70H1109282/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JM1BN1L70H1109282/build_sheet.pdf"
+   }
   }
  ]
 }
