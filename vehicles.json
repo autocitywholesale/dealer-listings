@@ -6105,7 +6105,25 @@
     "pdf": "incoming/1GCRDEED1RZ340545/carfax.pdf"
    },
    "build_sheet": {
-    "spec_sheet": true,
+    "msrp": 70819,
+    "packages": [
+     "Preferred Equipment Group 1SP",
+     "Z71 Off-Road Package ($885): off-road suspension, skid plates, hill descent control, heavy-duty air filter, 2-spd Autotrac transfer case, dual exhaust system",
+     "Protection Package ($805): Chevytec spray-on bedliner, rear wheelhouse liners"
+    ],
+    "options": [
+     "Base price $61,999",
+     "5.3L EcoTec3 V8 engine $2,995",
+     "20\" gloss black painted aluminum wheels $920",
+     "Trailer brake controller $350",
+     "All-weather floor liners, Z71 (dealer installed) $315",
+     "275/60R-20 all-terrain tires $250",
+     "GVWR 3,175 kg (7,000 lb)",
+     "3.23 rear axle ratio",
+     "Total options $6,520",
+     "A/C charge $100",
+     "Destination $2,200"
+    ],
     "pdf": "incoming/1GCRDEED1RZ340545/build_sheet.pdf"
    }
   },
