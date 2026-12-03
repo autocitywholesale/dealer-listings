@@ -6480,7 +6480,7 @@
     "Drivetrain": "FWD",
     "Build date": "09/2016"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "71,838 km (Sep 23, 2026)",
