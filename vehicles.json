@@ -5476,7 +5476,7 @@
     "Factory tire size (door label)": "P245/60R18 104H on 18x8.0J rims front and rear",
     "Build date": "08/2017"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 18, 2026",
     "Last reported odometer": "125,418 km (Sep 22, 2026)",
