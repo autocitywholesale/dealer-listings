@@ -6194,6 +6194,38 @@
     "Engine": "2.0L 4-cylinder, gasoline"
    },
    "sold": false
+  },
+  {
+   "vin": "3VWL17AJ7HM309531",
+   "slug": "5h57ad1tsh0d",
+   "year": 2017,
+   "make": "Volkswagen",
+   "model": "Jetta",
+   "km": 257273,
+   "photos": [
+    "incoming/3VWL17AJ7HM309531/1.jpg",
+    "incoming/3VWL17AJ7HM309531/2.jpg",
+    "incoming/3VWL17AJ7HM309531/3.jpg",
+    "incoming/3VWL17AJ7HM309531/4.jpg",
+    "incoming/3VWL17AJ7HM309531/5.jpg",
+    "incoming/3VWL17AJ7HM309531/6.jpg",
+    "incoming/3VWL17AJ7HM309531/7.jpg",
+    "incoming/3VWL17AJ7HM309531/8.jpg",
+    "incoming/3VWL17AJ7HM309531/9.jpg",
+    "incoming/3VWL17AJ7HM309531/10.jpg",
+    "incoming/3VWL17AJ7HM309531/11.jpg",
+    "incoming/3VWL17AJ7HM309531/12.jpg",
+    "incoming/3VWL17AJ7HM309531/13.jpg",
+    "incoming/3VWL17AJ7HM309531/14.jpg"
+   ],
+   "specs": {
+    "Body": "Sedan, 4-door",
+    "Engine": "1.8L 4-cylinder, gasoline, turbo (1.8 TSI)",
+    "Transmission": "6-speed automatic",
+    "Drivetrain": "FWD",
+    "Build date": "01/2017"
+   },
+   "sold": false
   }
  ]
 }
