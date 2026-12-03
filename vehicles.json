@@ -4562,7 +4562,7 @@
     "VHR #": "74262516",
     "pdf": "incoming/KM8J3CA27HU309901/carfax.pdf"
    },
-   "sold": false,
+   "sold": true,
    "build_sheet": {
     "spec_sheet": true,
     "pdf": "incoming/KM8J3CA27HU309901/build_sheet.pdf"
