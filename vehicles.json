@@ -5884,7 +5884,7 @@
     "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
     "Build date": "06/2022"
    },
-   "sold": true,
+   "sold": false,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "160,724 km (Aug 26, 2026)",
