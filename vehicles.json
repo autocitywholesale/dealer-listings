@@ -6499,6 +6499,40 @@
     "spec_sheet": true,
     "pdf": "incoming/JM1BN1L70H1109282/build_sheet.pdf"
    }
+  },
+  {
+   "vin": "4S4BTHNDXN3196346",
+   "slug": "qmldxo0z625m",
+   "year": 2022,
+   "make": "Subaru",
+   "model": "Outback",
+   "km": 126951,
+   "photos": [
+    "incoming/4S4BTHNDXN3196346/1.jpg",
+    "incoming/4S4BTHNDXN3196346/2.jpg",
+    "incoming/4S4BTHNDXN3196346/3.jpg",
+    "incoming/4S4BTHNDXN3196346/4.jpg",
+    "incoming/4S4BTHNDXN3196346/5.jpg",
+    "incoming/4S4BTHNDXN3196346/6.jpg",
+    "incoming/4S4BTHNDXN3196346/7.jpg",
+    "incoming/4S4BTHNDXN3196346/8.jpg",
+    "incoming/4S4BTHNDXN3196346/9.jpg",
+    "incoming/4S4BTHNDXN3196346/10.jpg",
+    "incoming/4S4BTHNDXN3196346/11.jpg",
+    "incoming/4S4BTHNDXN3196346/12.jpg",
+    "incoming/4S4BTHNDXN3196346/13.jpg",
+    "incoming/4S4BTHNDXN3196346/14.jpg",
+    "incoming/4S4BTHNDXN3196346/15.jpg",
+    "incoming/4S4BTHNDXN3196346/16.jpg",
+    "incoming/4S4BTHNDXN3196346/17.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "225/60R18 100H on 18x7J rims front and rear"
+   },
+   "sold": false
   }
  ]
 }
