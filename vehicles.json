@@ -6532,7 +6532,25 @@
     "Drivetrain": "AWD",
     "Factory tire size (door label)": "225/60R18 100H on 18x7J rims front and rear"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "126,916 km (Nov 17, 2026)",
+    "Accidents/damage": "No accidents reported; 2 glass records: Feb 15, 2023, New Brunswick, $1,079.00; Feb 20, 2024, New Brunswick, $1,342.00",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Mar 2022)",
+    "Open recalls": "None",
+    "records": [
+     "Nov 17, 2026: Fox Subaru, Fredericton NB, 126,916 km, four wheel alignment performed, lower control arm(s) and trailing arm(s) replaced, odometer replaced",
+     "17 service records in total reported"
+    ],
+    "VHR #": "74548994",
+    "pdf": "incoming/4S4BTHNDXN3196346/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/4S4BTHNDXN3196346/build_sheet.pdf"
+   }
   }
  ]
 }
