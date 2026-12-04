@@ -6089,7 +6089,7 @@
     "Factory tire size (door label)": "275/60R20 S on 20x9J front and rear, spare 255/80R17 S on 17x8J",
     "Build date": "05/2024"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "19,908 km (Nov 5, 2026)",
