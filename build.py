@@ -27,7 +27,25 @@ footer{text-align:center;padding:24px;color:#555;font-size:.9rem}
 .sharealt{font-size:.85rem;color:#555}.sharealt a{color:#13315c}.sharemsg{font-size:.85rem;font-weight:600;color:#1e7e34;min-height:1.1em}
 .cardshare{margin-top:6px;background:none;border:1px solid #13315c;color:#13315c;border-radius:6px;padding:7px 12px;cursor:pointer;font-family:inherit;font-size:.95rem;display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .vinline{margin:4px 0 0;font-size:1.05rem}.vin{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.04em;user-select:all;-webkit-user-select:all;background:#eef2f7;padding:2px 6px;border-radius:4px}.vincopy{margin-left:6px;background:none;border:1px solid #13315c;color:#13315c;border-radius:5px;padding:2px 8px;font-size:.8rem;cursor:pointer;font-family:inherit}
-@media(max-width:600px){.sharebox{width:100%}.sharebtn{width:100%;font-size:1.15rem;padding:14px}}#crm-owner-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#crm-owner-bar[hidden]{display:none!important}#crm-owner-bar a.btn{margin-top:0}#crm-owner-bar a.crm-remove{background:#8b1e1e}#crm-owner-bar a.crm-keep{background:#165c2a}#crm-owner-bar a.crm-kept{background:#6b7280;cursor:default}"""
+@media(max-width:600px){.sharebox{width:100%}.sharebtn{width:100%;font-size:1.15rem;padding:14px}}#crm-owner-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#crm-owner-bar[hidden]{display:none!important}#crm-owner-bar a.btn{margin-top:0}#crm-owner-bar a.crm-remove{background:#8b1e1e}#crm-owner-bar a.crm-keep{background:#165c2a}#crm-owner-bar a.crm-kept{background:#6b7280;cursor:default}
+.carousel{position:relative;background:#000;border-radius:10px;overflow:hidden}
+.carousel-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;height:min(600px,75vw)}
+.carousel-track::-webkit-scrollbar{display:none}
+a.carousel-slide{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;text-decoration:none;color:inherit}
+.carousel-slide img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;pointer-events:none}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(13,13,13,.55);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.carousel-btn:hover,.carousel-btn:focus-visible{background:rgba(13,13,13,.8);outline:none}
+.carousel-prev{left:10px}.carousel-next{right:10px}
+.carousel-counter{position:absolute;bottom:12px;right:12px;z-index:2;background:rgba(0,0,0,.65);color:#fff;padding:4px 10px;border-radius:999px;font-size:.85rem;font-weight:600;pointer-events:none}
+.carousel.single .carousel-btn,.carousel.single .carousel-counter{display:none}
+.lightbox{position:fixed;inset:0;z-index:9999;background:#000}
+.lightbox[hidden]{display:none!important}
+.lightbox .carousel{height:100%;border-radius:0}
+.lightbox .carousel-track{height:100%;max-height:none}
+.lightbox .carousel-slide img{max-height:100vh;max-width:100vw}
+.lightbox-close{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px;border:0;border-radius:50%;background:rgba(13,13,13,.55);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
+.lightbox-close:hover{background:rgba(13,13,13,.8)}
+@media(max-width:600px){.carousel-btn{width:38px;height:38px;font-size:1.55rem}.carousel-prev{left:6px}.carousel-next{right:6px}}"""
 ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>'
 SHARE_JS = """(function(){function note(el,t){var m=el.closest('[data-share-root]');m=m&&m.querySelector('.sharemsg');if(m){m.textContent=t;setTimeout(function(){m.textContent=''},3000)}else{alert(t)}}
 function copy(u){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(u);return new Promise(function(ok,no){var a=document.createElement('textarea');a.value=u;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?ok():no()}catch(x){no(x)}document.body.removeChild(a)})}
@@ -61,6 +79,51 @@ function go(){history.replaceState({},'',location.pathname)}
 if(!t){msg.className='bad';msg.textContent='Open this page from your CRM Account screen (Set up owner buttons in this browser) while signed in as Derek.';return}
 try{localStorage.setItem(KEY,t)}catch(e){msg.className='bad';msg.textContent='This browser blocked saving the setup. Turn off Private/Incognito mode and try again.';go();return}
 msg.className='ok';msg.textContent='This browser can show Open in CRM and Remove from WSS on listing pages. You can close this tab.';go()})();</script></body></html>"""
+CAROUSEL_JS = """(function(){
+function $(el,s){return el.querySelector(s)}
+function idx(t){var w=t.clientWidth;return w?Math.round(t.scrollLeft/w):0}
+function go(t,i,instant){var n=t.children.length;if(!n)return;i=(i%n+n)%n;t.scrollTo({left:i*t.clientWidth,behavior:instant?'auto':'smooth'})}
+function paint(root){var t=$(root,'.carousel-track'),c=$(root,'.carousel-counter');if(t&&c)c.textContent=(idx(t)+1)+' / '+t.children.length}
+function bind(root){
+  var t=$(root,'.carousel-track');if(!t||root.getAttribute('data-bound'))return;root.setAttribute('data-bound','1');
+  var p=$(root,'.carousel-prev'),n=$(root,'.carousel-next');
+  if(p)p.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();go(t,idx(t)-1)});
+  if(n)n.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();go(t,idx(t)+1)});
+  var st;t.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(function(){paint(root)},30)},{passive:true});
+  root.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(t,idx(t)-1)}if(e.key==='ArrowRight'){e.preventDefault();go(t,idx(t)+1)}});
+  var x0,y0,moved;
+  t.addEventListener('pointerdown',function(e){x0=e.clientX;y0=e.clientY;moved=false});
+  t.addEventListener('pointermove',function(e){if(x0!=null&&(Math.abs(e.clientX-x0)>8||Math.abs(e.clientY-y0)>8))moved=true},{passive:true});
+  t.addEventListener('click',function(e){
+    var a=e.target.closest('a.carousel-slide');if(!a)return;
+    e.preventDefault();
+    if(moved||root.getAttribute('data-lightbox')==='1')return;
+    openLb(root,idx(t));
+  });
+  window.addEventListener('resize',function(){go(t,idx(t),true)});
+  paint(root);
+}
+function openLb(src,i){
+  var lb=document.getElementById('photo-lightbox');
+  if(!lb){
+    lb=document.createElement('div');lb.id='photo-lightbox';lb.className='lightbox';lb.hidden=true;
+    lb.innerHTML='<div class="carousel" data-lightbox="1"><button type="button" class="lightbox-close" aria-label="Close">&times;</button><div class="carousel-track" tabindex="0"></div><button type="button" class="carousel-btn carousel-prev" aria-label="Previous photo">\u2039</button><button type="button" class="carousel-btn carousel-next" aria-label="Next photo">\u203A</button><div class="carousel-counter" aria-live="polite"></div></div>';
+    document.body.appendChild(lb);
+    $(lb,'.lightbox-close').addEventListener('click',closeLb);
+    document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape'){closeLb();return}var t=$(lb,'.carousel-track');if(e.key==='ArrowLeft'){e.preventDefault();go(t,idx(t)-1)}if(e.key==='ArrowRight'){e.preventDefault();go(t,idx(t)+1)}});
+  }
+  var srcT=$(src,'.carousel-track'),t=$(lb,'.carousel-track'),root=$(lb,'.carousel');
+  t.innerHTML=srcT.innerHTML;
+  Array.prototype.forEach.call(t.querySelectorAll('img'),function(img){img.removeAttribute('loading')});
+  var n=t.children.length;
+  if(n<2)root.classList.add('single');else root.classList.remove('single');
+  document.body.style.overflow='hidden';lb.hidden=false;
+  bind(root);
+  requestAnimationFrame(function(){requestAnimationFrame(function(){go(t,i,true);paint(root);t.focus()})});
+}
+function closeLb(){var lb=document.getElementById('photo-lightbox');if(!lb)return;lb.hidden=true;document.body.style.overflow=''}
+Array.prototype.forEach.call(document.querySelectorAll('[data-carousel]'),bind);
+})();"""
 def sharebtn(url, ttl, cls="sharebtn", label="Share"):
     return f'<button type="button" class="{cls}" data-share-url="{e(url)}" data-share-title="{e(ttl)}">{ICON} {label}</button>'
 SITE_SHORT = "Auto City Wholesale"
@@ -70,7 +133,7 @@ def page(title, body, rel="", head=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>{e(title)}</title>{head}<link rel="stylesheet" href="{rel}style.css"></head><body>
 <header><h1>{e(c['name'])}</h1><p>Dealer-to-dealer inventory · {e(c['addr'])}</p></header>
-<main>{body}</main><footer>{e(c['name'])} · {e(c['addr'])}<br>Dealer-to-dealer listing. Information provided as-is; verify before purchase.</footer><script>{SHARE_JS}</script><script>{CRM_JS}</script></body></html>"""
+<main>{body}</main><footer>{e(c['name'])} · {e(c['addr'])}<br>Dealer-to-dealer listing. Information provided as-is; verify before purchase.</footer><script>{SHARE_JS}</script><script>{CRM_JS}</script><script>{CAROUSEL_JS}</script></body></html>"""
 SLUG_CHARS = string.ascii_lowercase + string.digits
 def new_slug(): return "".join(secrets.choice(SLUG_CHARS) for _ in range(12))
 def share_url(v): return BASE + "v/" + v["slug"] + "/"
@@ -95,8 +158,23 @@ def vpage(v, imgs):
          f'<div class="sharemsg" role="status" aria-live="polite"></div>'
          f'<div class="sharealt">Or share by <a href="{e(em)}">Email</a> · <a href="{e(sms)}">Text</a></div></div></div>')
     b += f"<div id=\"crm-owner-bar\" hidden data-vin=\"{e(v['vin'])}\"></div>"
-    if not imgs: b += '<div class="noimg hero" style="aspect-ratio:16/6">Photos coming soon</div>'
-    if imgs: b += f'<img class="hero" src="{imgs[0]}" alt="">' + ('<h3>Photos</h3><div class="gal">' + "".join(f'<a href="{i}"><img src="{i}" loading="lazy" alt=""></a>' for i in imgs) + "</div>" if len(imgs) > 1 else "")
+    if not imgs:
+        b += '<div class="noimg hero" style="aspect-ratio:16/6">Photos coming soon</div>'
+    else:
+        n = len(imgs)
+        slides = "".join(
+            f'<a class="carousel-slide" href="{im}"><img src="{im}" alt="Photo {i + 1} of {n}"'
+            f'{"" if i == 0 else " loading=\"lazy\""}></a>'
+            for i, im in enumerate(imgs)
+        )
+        single = " single" if n == 1 else ""
+        ctrls = "" if n == 1 else (
+            '<button type="button" class="carousel-btn carousel-prev" aria-label="Previous photo">\u2039</button>'
+            '<button type="button" class="carousel-btn carousel-next" aria-label="Next photo">\u203A</button>'
+            f'<div class="carousel-counter" aria-live="polite">1 / {n}</div>'
+        )
+        b += (f'<div class="carousel{single}" data-carousel role="region" aria-roledescription="carousel" aria-label="Vehicle photos">'
+              f'<div class="carousel-track" tabindex="0">{slides}</div>{ctrls}</div>')
     b += f"<section><h2>Overview</h2><table><tr><td>VIN</td><td>{e(v['vin'])}</td></tr><tr><td>Kilometres</td><td>{v['km']:,} km</td></tr>{pr}</table>"
     if v.get("specs"): b += rows(v["specs"])
     if v.get("notes"): b += f"<p>{e(v['notes'])}</p>"
