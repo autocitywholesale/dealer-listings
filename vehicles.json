@@ -6551,6 +6551,38 @@
     "spec_sheet": true,
     "pdf": "incoming/4S4BTHNDXN3196346/build_sheet.pdf"
    }
+  },
+  {
+   "vin": "JF2SKERC9NH525937",
+   "slug": "nq10r0rfx1fr",
+   "year": 2022,
+   "make": "Subaru",
+   "model": "Forester",
+   "km": 91649,
+   "photos": [
+    "incoming/JF2SKERC9NH525937/1.jpg",
+    "incoming/JF2SKERC9NH525937/2.jpg",
+    "incoming/JF2SKERC9NH525937/3.jpg",
+    "incoming/JF2SKERC9NH525937/4.jpg",
+    "incoming/JF2SKERC9NH525937/5.jpg",
+    "incoming/JF2SKERC9NH525937/6.jpg",
+    "incoming/JF2SKERC9NH525937/7.jpg",
+    "incoming/JF2SKERC9NH525937/8.jpg",
+    "incoming/JF2SKERC9NH525937/9.jpg",
+    "incoming/JF2SKERC9NH525937/10.jpg",
+    "incoming/JF2SKERC9NH525937/11.jpg",
+    "incoming/JF2SKERC9NH525937/12.jpg",
+    "incoming/JF2SKERC9NH525937/13.jpg",
+    "incoming/JF2SKERC9NH525937/14.jpg",
+    "incoming/JF2SKERC9NH525937/15.jpg"
+   ],
+   "specs": {
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
+    "Build date": "09/2022"
+   },
+   "sold": false
   }
  ]
 }
