@@ -6582,7 +6582,25 @@
     "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
     "Build date": "09/2022"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "91,454 km (Nov 16, 2026)",
+    "Accidents/damage": "1 estimate: Dec 31, 2023, Fredericton, New Brunswick, $8,128.57 (estimate date Jan 4, 2024)",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history",
+    "Owners": "1 (first owner reported Nov 2022)",
+    "Open recalls": "None",
+    "records": [
+     "Nov 16, 2026: Fox Subaru, Fredericton NB, 91,454 km, maintenance inspection, oil and filter changed, rear brake pads and rotors replaced",
+     "19 service records in total reported"
+    ],
+    "VHR #": "74545130",
+    "pdf": "incoming/JF2SKERC9NH525937/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2SKERC9NH525937/build_sheet.pdf"
+   }
   },
   {
    "vin": "1FTFW1ET5DKE53364",
@@ -6650,7 +6668,25 @@
     "Drivetrain": "4x2",
     "Build date": "08/2021"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "93,719 km (Feb 17, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history; loan/lien reported on Dec 17, 2021 registration",
+    "Owners": "1 (first owner reported Dec 2021)",
+    "Open recalls": "None",
+    "records": [
+     "Feb 17, 2026: Fredericton Nissan, 93,719 km, maintenance inspection, oil and filter changed",
+     "6 service records in total reported"
+    ],
+    "VHR #": "74536166",
+    "pdf": "incoming/3N1AB8CV6MY325092/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/3N1AB8CV6MY325092/build_sheet.pdf"
+   }
   },
   {
    "vin": "3GNKBHRS9MS550549",
@@ -6757,7 +6793,25 @@
     "Factory tire size (door label)": "P225/55R19 99V on 19x7J rims front and rear",
     "Build date": "02/2024"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "Not reported",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history; loan/lien reported on Apr 19, 2024 registration",
+    "Owners": "2 reported (first Apr 2024; new owner Apr 2025)",
+    "Open recalls": "None",
+    "records": [
+     "Apr 4, 2024: Fredericton Mazda, pre-delivery inspection",
+     "1 service record in total reported"
+    ],
+    "VHR #": "74536332",
+    "pdf": "incoming/JM3KFBCL1R0468963/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JM3KFBCL1R0468963/build_sheet.pdf"
+   }
   },
   {
    "vin": "3GCNAAED8RG430694",
@@ -6791,7 +6845,25 @@
     "Factory tire size (door label)": "255/70R17 S on 17x8J rims front, rear and spare",
     "Build date": "07/2024"
    },
-   "sold": false
+   "sold": false,
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "Not reported",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "Ontario, then New Brunswick, Normal branding; U.S. history found (Arizona)",
+    "Owners": "1 (first owner reported Aug 2025)",
+    "Open recalls": "None",
+    "records": [
+     "Aug 21, 2024: Applewood Chevrolet Cadillac Buick GMC, Mississauga ON, pre-delivery inspection",
+     "1 service record in total reported"
+    ],
+    "VHR #": "74536091",
+    "pdf": "incoming/3GCNAAED8RG430694/carfax.pdf"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/3GCNAAED8RG430694/build_sheet.pdf"
+   }
   }
  ]
 }
