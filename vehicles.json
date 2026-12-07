@@ -6617,6 +6617,40 @@
     "Build date": "03/2013"
    },
    "sold": true
+  },
+  {
+   "vin": "3N1AB8CV6MY325092",
+   "slug": "c62f8ugeokjg",
+   "year": 2021,
+   "make": "Nissan",
+   "model": "Sentra",
+   "km": 113639,
+   "photos": [
+    "incoming/3N1AB8CV6MY325092/1.jpg",
+    "incoming/3N1AB8CV6MY325092/2.jpg",
+    "incoming/3N1AB8CV6MY325092/3.jpg",
+    "incoming/3N1AB8CV6MY325092/4.jpg",
+    "incoming/3N1AB8CV6MY325092/5.jpg",
+    "incoming/3N1AB8CV6MY325092/6.jpg",
+    "incoming/3N1AB8CV6MY325092/7.jpg",
+    "incoming/3N1AB8CV6MY325092/8.jpg",
+    "incoming/3N1AB8CV6MY325092/9.jpg",
+    "incoming/3N1AB8CV6MY325092/10.jpg",
+    "incoming/3N1AB8CV6MY325092/11.jpg",
+    "incoming/3N1AB8CV6MY325092/12.jpg",
+    "incoming/3N1AB8CV6MY325092/13.jpg",
+    "incoming/3N1AB8CV6MY325092/14.jpg",
+    "incoming/3N1AB8CV6MY325092/15.jpg",
+    "incoming/3N1AB8CV6MY325092/16.jpg"
+   ],
+   "specs": {
+    "Body": "Sedan",
+    "Engine": "2.0L, gasoline",
+    "Transmission": "CVT",
+    "Drivetrain": "4x2",
+    "Build date": "08/2021"
+   },
+   "sold": false
   }
  ]
 }
