@@ -1,17 +1,44 @@
 name: Build and deploy to GitHub Pages
-on: {push: {branches: [main]}, workflow_dispatch: {}}
-permissions: {contents: read, pages: write, id-token: write}
-concurrency: {group: pages, cancel-in-progress: true}
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+# GITHUB_TOKEN needs these to publish Pages; listing data is unchanged.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Do not cancel an in-progress production deploy when another push arrives.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  deploy:
+  # Upload the site in its own job so the github-pages artifact is fully
+  # visible to the API before deploy-pages looks it up. A same-job
+  # upload+deploy races the artifact index and fails with
+  # "No artifacts named github-pages were found".
+  build:
     runs-on: ubuntu-latest
-    environment: {name: github-pages}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
+        with:
+          python-version: "3.12"
       - run: pip install pillow && python3 build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
-        with: {path: dist}
-      - uses: actions/deploy-pages@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
