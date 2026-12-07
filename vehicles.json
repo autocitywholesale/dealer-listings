@@ -6722,6 +6722,42 @@
     "Build date": "10/2012"
    },
    "sold": true
+  },
+  {
+   "vin": "JM3KFBCL1R0468963",
+   "slug": "x20ri2qug0f3",
+   "year": 2024,
+   "make": "Mazda",
+   "model": "CX-5",
+   "km": 39907,
+   "photos": [
+    "incoming/JM3KFBCL1R0468963/1.jpg",
+    "incoming/JM3KFBCL1R0468963/2.jpg",
+    "incoming/JM3KFBCL1R0468963/3.jpg",
+    "incoming/JM3KFBCL1R0468963/4.jpg",
+    "incoming/JM3KFBCL1R0468963/5.jpg",
+    "incoming/JM3KFBCL1R0468963/6.jpg",
+    "incoming/JM3KFBCL1R0468963/7.jpg",
+    "incoming/JM3KFBCL1R0468963/8.jpg",
+    "incoming/JM3KFBCL1R0468963/9.jpg",
+    "incoming/JM3KFBCL1R0468963/10.jpg",
+    "incoming/JM3KFBCL1R0468963/11.jpg",
+    "incoming/JM3KFBCL1R0468963/12.jpg",
+    "incoming/JM3KFBCL1R0468963/13.jpg",
+    "incoming/JM3KFBCL1R0468963/14.jpg",
+    "incoming/JM3KFBCL1R0468963/15.jpg",
+    "incoming/JM3KFBCL1R0468963/16.jpg",
+    "incoming/JM3KFBCL1R0468963/17.jpg"
+   ],
+   "specs": {
+    "Body": "SUV",
+    "Engine": "2.5L 4-cylinder, gasoline (PY)",
+    "Transmission": "6-speed automatic",
+    "Drivetrain": "4WD",
+    "Factory tire size (door label)": "P225/55R19 99V on 19x7J rims front and rear",
+    "Build date": "02/2024"
+   },
+   "sold": false
   }
  ]
 }
