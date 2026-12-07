@@ -6685,6 +6685,43 @@
     "Build date": "03/2021"
    },
    "sold": true
+  },
+  {
+   "vin": "1FMCU9H99DUB48182",
+   "slug": "marisblegftt",
+   "year": 2013,
+   "make": "Ford",
+   "model": "Escape",
+   "km": 151504,
+   "photos": [
+    "incoming/1FMCU9H99DUB48182/1.jpg",
+    "incoming/1FMCU9H99DUB48182/2.jpg",
+    "incoming/1FMCU9H99DUB48182/3.jpg",
+    "incoming/1FMCU9H99DUB48182/4.jpg",
+    "incoming/1FMCU9H99DUB48182/5.jpg",
+    "incoming/1FMCU9H99DUB48182/6.jpg",
+    "incoming/1FMCU9H99DUB48182/7.jpg",
+    "incoming/1FMCU9H99DUB48182/8.jpg",
+    "incoming/1FMCU9H99DUB48182/9.jpg",
+    "incoming/1FMCU9H99DUB48182/10.jpg",
+    "incoming/1FMCU9H99DUB48182/11.jpg",
+    "incoming/1FMCU9H99DUB48182/12.jpg",
+    "incoming/1FMCU9H99DUB48182/13.jpg",
+    "incoming/1FMCU9H99DUB48182/14.jpg",
+    "incoming/1FMCU9H99DUB48182/15.jpg",
+    "incoming/1FMCU9H99DUB48182/16.jpg",
+    "incoming/1FMCU9H99DUB48182/17.jpg",
+    "incoming/1FMCU9H99DUB48182/18.jpg",
+    "incoming/1FMCU9H99DUB48182/19.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Engine": "2.0L 4-cylinder, gasoline",
+    "Drivetrain": "4WD",
+    "Factory tire size (door label)": "235/50R18 97H on 18x7.5J rims front and rear",
+    "Build date": "10/2012"
+   },
+   "sold": false
   }
  ]
 }
