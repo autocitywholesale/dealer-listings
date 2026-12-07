@@ -6758,6 +6758,40 @@
     "Build date": "02/2024"
    },
    "sold": false
+  },
+  {
+   "vin": "3GCNAAED8RG430694",
+   "slug": "lqutiht2rrgt",
+   "year": 2024,
+   "make": "Chevrolet",
+   "model": "Silverado 1500",
+   "km": 28858,
+   "photos": [
+    "incoming/3GCNAAED8RG430694/1.jpg",
+    "incoming/3GCNAAED8RG430694/2.jpg",
+    "incoming/3GCNAAED8RG430694/3.jpg",
+    "incoming/3GCNAAED8RG430694/4.jpg",
+    "incoming/3GCNAAED8RG430694/5.jpg",
+    "incoming/3GCNAAED8RG430694/6.jpg",
+    "incoming/3GCNAAED8RG430694/7.jpg",
+    "incoming/3GCNAAED8RG430694/8.jpg",
+    "incoming/3GCNAAED8RG430694/9.jpg",
+    "incoming/3GCNAAED8RG430694/10.jpg",
+    "incoming/3GCNAAED8RG430694/11.jpg",
+    "incoming/3GCNAAED8RG430694/12.jpg",
+    "incoming/3GCNAAED8RG430694/13.jpg",
+    "incoming/3GCNAAED8RG430694/14.jpg",
+    "incoming/3GCNAAED8RG430694/15.jpg",
+    "incoming/3GCNAAED8RG430694/16.jpg"
+   ],
+   "specs": {
+    "Body": "Pickup",
+    "Engine": "5.3L 8-cylinder, gasoline (L84)",
+    "Drivetrain": "4x2",
+    "Factory tire size (door label)": "255/70R17 S on 17x8J rims front, rear and spare",
+    "Build date": "07/2024"
+   },
+   "sold": false
   }
  ]
 }
