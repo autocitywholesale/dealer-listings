@@ -6651,6 +6651,40 @@
     "Build date": "08/2021"
    },
    "sold": false
+  },
+  {
+   "vin": "3GNKBHRS9MS550549",
+   "slug": "z2tqzwdezoa2",
+   "year": 2021,
+   "make": "Chevrolet",
+   "model": "Blazer",
+   "km": 148234,
+   "photos": [
+    "incoming/3GNKBHRS9MS550549/1.jpg",
+    "incoming/3GNKBHRS9MS550549/2.jpg",
+    "incoming/3GNKBHRS9MS550549/3.jpg",
+    "incoming/3GNKBHRS9MS550549/4.jpg",
+    "incoming/3GNKBHRS9MS550549/5.jpg",
+    "incoming/3GNKBHRS9MS550549/6.jpg",
+    "incoming/3GNKBHRS9MS550549/7.jpg",
+    "incoming/3GNKBHRS9MS550549/8.jpg",
+    "incoming/3GNKBHRS9MS550549/9.jpg",
+    "incoming/3GNKBHRS9MS550549/10.jpg",
+    "incoming/3GNKBHRS9MS550549/11.jpg",
+    "incoming/3GNKBHRS9MS550549/12.jpg",
+    "incoming/3GNKBHRS9MS550549/13.jpg",
+    "incoming/3GNKBHRS9MS550549/14.jpg",
+    "incoming/3GNKBHRS9MS550549/15.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Engine": "3.6L V6, gasoline (LGX)",
+    "Transmission": "9-speed automatic",
+    "Drivetrain": "AWD",
+    "Factory tire size (door label)": "235/65R18 H on 18x8J rims front and rear; spare T135/70R18 M on 18x4.5B",
+    "Build date": "03/2021"
+   },
+   "sold": false
   }
  ]
 }
