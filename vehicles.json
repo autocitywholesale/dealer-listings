@@ -6966,6 +6966,44 @@
     "pdf": "incoming/3CZRZ2H51TM103383/carfax.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "3GCUKHE83SG389627",
+   "slug": "kgaf3grqyx5x",
+   "year": 2025,
+   "make": "Chevrolet",
+   "model": "Silverado 1500",
+   "trim": "ZR2",
+   "km": 13301,
+   "photos": [
+    "incoming/3GCUKHE83SG389627/1.jpg",
+    "incoming/3GCUKHE83SG389627/2.jpg",
+    "incoming/3GCUKHE83SG389627/3.jpg",
+    "incoming/3GCUKHE83SG389627/4.jpg",
+    "incoming/3GCUKHE83SG389627/5.jpg",
+    "incoming/3GCUKHE83SG389627/6.jpg",
+    "incoming/3GCUKHE83SG389627/7.jpg",
+    "incoming/3GCUKHE83SG389627/8.jpg",
+    "incoming/3GCUKHE83SG389627/9.jpg",
+    "incoming/3GCUKHE83SG389627/10.jpg",
+    "incoming/3GCUKHE83SG389627/11.jpg",
+    "incoming/3GCUKHE83SG389627/12.jpg"
+   ],
+   "specs": {
+    "Body": "Crew Cab pickup, 4-door",
+    "Engine": "3.0L Duramax inline-6 turbo diesel (LZ0)",
+    "Transmission": "Automatic",
+    "Drivetrain": "4WD",
+    "Exterior colour": "Black",
+    "Factory tire size (door label)": "LT275/70R18 on 18x8.5J rims",
+    "Built": "Silao, Mexico",
+    "Build date": "06/2025"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/3GCUKHE83SG389627/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }

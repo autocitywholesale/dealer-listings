@@ -189,14 +189,14 @@ def vpage(v, imgs):
         if bs.get("pdf"): b += f'<p><a class="btn" href="{e(os.path.basename(bs["pdf"]))}">{"Factory specifications - NHTSA VIN decode (PDF)" if spec else "Window sticker / build sheet (PDF)"}</a></p>{"<p><small>Source: NHTSA VIN decode. Factory window sticker not available.</small></p>" if spec else ""}'
     else: b += "<p>Not available.</p>"
     cf = v.get("carfax") or {}
-    b += "</section><section><h2>Carfax Canada history summary</h2>"
+    b += "</section>"
     if cf:
+        b += "<section><h2>Carfax Canada history summary</h2>"
         b += rows({k: val for k, val in cf.items() if k not in ("pdf", "url", "records") and val not in (None, "")})
         if cf.get("records"): b += "<ul>" + "".join(f"<li>{e(r)}</li>" for r in cf["records"]) + "</ul>"
         if cf.get("pdf"): b += f'<p><a class="btn" href="{e(os.path.basename(cf["pdf"]))}">Full Carfax report (PDF)</a></p>'
         if cf.get("url"): b += f'<p><a href="{e(cf["url"])}" rel="noopener">View online Carfax report</a></p>'
-    else: b += "<p>Not available.</p>"
-    b += "</section>"
+        b += "</section>"
     desc = f"{title(v)} - {v['km']:,} km. Dealer-to-dealer wholesale listing."
     og = [("og:type", "website"), ("og:site_name", SITE_SHORT), ("og:title", stitle), ("og:description", desc), ("og:url", url)]
     if imgs: og.append(("og:image", url + imgs[0]))
