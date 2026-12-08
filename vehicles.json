@@ -6864,6 +6864,52 @@
     "spec_sheet": true,
     "pdf": "incoming/3GCNAAED8RG430694/build_sheet.pdf"
    }
+  },
+  {
+   "vin": "2HKRS6H78SH205027",
+   "slug": "stsuiiq4nm31",
+   "year": 2025,
+   "make": "Honda",
+   "model": "CR-V Hybrid",
+   "trim": "EX-L",
+   "km": 21276,
+   "photos": [
+    "incoming/2HKRS6H78SH205027/1.jpg",
+    "incoming/2HKRS6H78SH205027/2.jpg",
+    "incoming/2HKRS6H78SH205027/3.jpg",
+    "incoming/2HKRS6H78SH205027/4.jpg",
+    "incoming/2HKRS6H78SH205027/5.jpg",
+    "incoming/2HKRS6H78SH205027/6.jpg",
+    "incoming/2HKRS6H78SH205027/7.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "2.0L 4-cylinder, gasoline hybrid (LFC3)",
+    "Transmission": "e-CVT",
+    "Drivetrain": "AWD",
+    "Exterior colour": "Dark blue (paint code B640M), black wheels",
+    "Built": "Alliston, Ontario, Canada",
+    "Build date": "06/2024",
+    "Factory tire size (door label)": "235/60R18 103H on 18x7.5J rims"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/2HKRS6H78SH205027/build_sheet.pdf"
+   },
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "Not reported",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history; loan/lien reported on Aug 20, 2024 registration",
+    "Owners": "1 (first owner reported Aug 2024)",
+    "Open recalls": "2: HQ71 Tire Repair Kit Canister May Rupture (Jun 4, 2026); HQ79 Head Gasket May Develop an Internal Coolant Leak (Jul 16, 2026)",
+    "records": [
+     "0 service records reported"
+    ],
+    "VHR #": "74523344",
+    "pdf": "incoming/2HKRS6H78SH205027/carfax.pdf"
+   },
+   "sold": false
   }
  ]
 }
