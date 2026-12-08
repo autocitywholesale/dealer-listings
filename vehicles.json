@@ -3868,7 +3868,7 @@
     "Factory tire size (door label)": "255/50R20 105H on 20x8.5J rims",
     "Build date": "10/2018"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 18, 2026",
     "Last reported odometer": "103,894 km (Oct 13, 2026)",
@@ -5686,7 +5686,7 @@
     "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
     "Build date": "10/2018"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 17, 2026",
     "Last reported odometer": "64,895 km (Nov 2, 2023)",
@@ -6282,7 +6282,7 @@
     "Factory tire size (door label)": "P225/60R17 98H on 17x7J rims front and rear",
     "Build date": "11/2017"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "144,709 km (May 14, 2026)",
@@ -6331,7 +6331,7 @@
     "Drivetrain": "4WD",
     "Build date": "10/2018"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 18, 2026",
     "Last reported odometer": "63,585 km (Nov 15, 2022)",
