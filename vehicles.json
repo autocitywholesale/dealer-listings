@@ -6910,6 +6910,62 @@
     "pdf": "incoming/2HKRS6H78SH205027/carfax.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "3CZRZ2H51TM103383",
+   "slug": "oykd1xcc8gpf",
+   "year": 2026,
+   "make": "Honda",
+   "model": "HR-V",
+   "trim": "Sport",
+   "km": 53670,
+   "photos": [
+    "incoming/3CZRZ2H51TM103383/1.jpg",
+    "incoming/3CZRZ2H51TM103383/2.jpg",
+    "incoming/3CZRZ2H51TM103383/3.jpg",
+    "incoming/3CZRZ2H51TM103383/4.jpg",
+    "incoming/3CZRZ2H51TM103383/5.jpg",
+    "incoming/3CZRZ2H51TM103383/6.jpg",
+    "incoming/3CZRZ2H51TM103383/7.jpg",
+    "incoming/3CZRZ2H51TM103383/8.jpg",
+    "incoming/3CZRZ2H51TM103383/9.jpg",
+    "incoming/3CZRZ2H51TM103383/10.jpg",
+    "incoming/3CZRZ2H51TM103383/11.jpg",
+    "incoming/3CZRZ2H51TM103383/12.jpg",
+    "incoming/3CZRZ2H51TM103383/13.jpg"
+   ],
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "2.0L 4-cylinder, gasoline (K20Z5)",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Exterior colour": "Blue (paint code B637P)",
+    "Factory tire size (door label)": "225/55R18 98H on 18x7.0J rims",
+    "Built": "Celaya, Mexico",
+    "Build date": "06/2025"
+   },
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/3CZRZ2H51TM103383/build_sheet.pdf"
+   },
+   "carfax": {
+    "Report date": "November 30, 2026",
+    "Last reported odometer": "49,808 km (Oct 15, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick, Normal branding; U.S. history found (service in Presque Isle, Maine, Oct 2025); loan/lien reported on Aug 7, 2025 registration",
+    "Owners": "1 (first owner reported Aug 2025)",
+    "Open recalls": "None (no safety recall information available)",
+    "records": [
+     "Oct 18, 2025: VIP Tires & Service, Presque Isle ME, 9,107 mi, maintenance inspection, alignment checked, oil and filter changed",
+     "Jan 22, 2026: Grant's Service Center, Perth-Andover NB, 19,397 km, oil and filter changed",
+     "Jul 21, 2026: Grant's Service Center, Perth-Andover NB, two tires replaced, mounted and balanced",
+     "Oct 15, 2026: Grant's Service Center, Perth-Andover NB, 49,808 km, oil and filter changed",
+     "4 service records in total reported"
+    ],
+    "VHR #": "74523338",
+    "pdf": "incoming/3CZRZ2H51TM103383/carfax.pdf"
+   },
+   "sold": false
   }
  ]
 }
