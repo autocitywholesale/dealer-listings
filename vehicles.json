@@ -7004,6 +7004,53 @@
     "pdf": "incoming/3GCUKHE83SG389627/build_sheet.pdf"
    },
    "sold": true
+  },
+  {
+   "vin": "KL4MMESL6NB142174",
+   "slug": "w2qq89w7jpf2",
+   "year": 2022,
+   "make": "Buick",
+   "model": "Encore GX",
+   "trim": "SEL",
+   "km": 125760,
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "1.3L turbo 3-cylinder, gasoline (L3T)",
+    "Transmission": "CVT (continuously variable)",
+    "Drivetrain": "AWD",
+    "Packages": "Sport Touring (ST) package (ST badge on liftgate)",
+    "Sunroof": "Dual-pane sunroof",
+    "Exterior colour": "Black",
+    "Factory tire size (door label)": "225/55R18 on 18x7.5J rims",
+    "Built": "GM Korea, Bupyeong, South Korea",
+    "Build date": "06/2022"
+   },
+   "photos": [
+    "incoming/KL4MMESL6NB142174/1.jpg",
+    "incoming/KL4MMESL6NB142174/2.jpg",
+    "incoming/KL4MMESL6NB142174/3.jpg",
+    "incoming/KL4MMESL6NB142174/4.jpg",
+    "incoming/KL4MMESL6NB142174/5.jpg",
+    "incoming/KL4MMESL6NB142174/6.jpg",
+    "incoming/KL4MMESL6NB142174/7.jpg",
+    "incoming/KL4MMESL6NB142174/8.jpg",
+    "incoming/KL4MMESL6NB142174/9.jpg",
+    "incoming/KL4MMESL6NB142174/10.jpg",
+    "incoming/KL4MMESL6NB142174/11.jpg",
+    "incoming/KL4MMESL6NB142174/12.jpg",
+    "incoming/KL4MMESL6NB142174/13.jpg",
+    "incoming/KL4MMESL6NB142174/14.jpg",
+    "incoming/KL4MMESL6NB142174/15.jpg",
+    "incoming/KL4MMESL6NB142174/16.jpg",
+    "incoming/KL4MMESL6NB142174/17.jpg",
+    "incoming/KL4MMESL6NB142174/18.jpg",
+    "incoming/KL4MMESL6NB142174/19.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/KL4MMESL6NB142174/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
