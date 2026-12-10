@@ -6582,7 +6582,7 @@
     "Factory tire size (door label)": "225/55R18 98H on 18x7J rims front and rear",
     "Build date": "09/2022"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "91,454 km (Nov 16, 2026)",
