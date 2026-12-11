@@ -7051,6 +7051,48 @@
     "pdf": "incoming/KL4MMESL6NB142174/build_sheet.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "1FMJU1RG2SEA61379",
+   "slug": "ju3c0y9a98dt",
+   "year": 2025,
+   "make": "Ford",
+   "model": "Expedition",
+   "trim": "Tremor",
+   "km": 44784,
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Engine": "3.5L turbo V6, flex fuel (GTDI)",
+    "Drivetrain": "4WD",
+    "Seating": "7",
+    "Exterior colour": "Black",
+    "Interior": "Black leather, Tremor embroidered headrests",
+    "Sunroof": "Panoramic glass roof",
+    "Factory tire size (door label)": "275/70R18 116S on 18x8.5J rims",
+    "Built": "Kentucky Truck, Louisville, Kentucky, USA",
+    "Build date": "09/2025"
+   },
+   "photos": [
+    "incoming/1FMJU1RG2SEA61379/1.jpg",
+    "incoming/1FMJU1RG2SEA61379/2.jpg",
+    "incoming/1FMJU1RG2SEA61379/3.jpg",
+    "incoming/1FMJU1RG2SEA61379/4.jpg",
+    "incoming/1FMJU1RG2SEA61379/5.jpg",
+    "incoming/1FMJU1RG2SEA61379/6.jpg",
+    "incoming/1FMJU1RG2SEA61379/7.jpg",
+    "incoming/1FMJU1RG2SEA61379/8.jpg",
+    "incoming/1FMJU1RG2SEA61379/9.jpg",
+    "incoming/1FMJU1RG2SEA61379/10.jpg",
+    "incoming/1FMJU1RG2SEA61379/11.jpg",
+    "incoming/1FMJU1RG2SEA61379/12.jpg",
+    "incoming/1FMJU1RG2SEA61379/13.jpg",
+    "incoming/1FMJU1RG2SEA61379/14.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1FMJU1RG2SEA61379/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
