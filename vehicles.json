@@ -7140,6 +7140,56 @@
     "pdf": "incoming/1GC4KTEY7SF193422/build_sheet.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "JF2GUHFC8RH387495",
+   "slug": "vwd4948oujld",
+   "year": 2024,
+   "make": "Subaru",
+   "model": "Crosstrek",
+   "trim": "Onyx",
+   "km": 24651,
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "2.5L 4-cylinder, gasoline, 182 hp",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Exterior colour": "Pearl White",
+    "Factory tire size (door label)": "225/55R18 on 18x7J rims front and rear",
+    "GVWR (door label)": "2,185 kg",
+    "Build date": "05/2024",
+    "Built": "Yajima Plant, Japan"
+   },
+   "notes": "NHTSA VIN decode and Carfax list the trim as Sport; Onyx is the Canadian name for this trim. Factory window sticker is not available for Subaru; a VIN-decode spec sheet is attached instead, with no MSRP or option list. More photos to follow.",
+   "photos": [
+    "incoming/JF2GUHFC8RH387495/1.jpg",
+    "incoming/JF2GUHFC8RH387495/2.jpg",
+    "incoming/JF2GUHFC8RH387495/3.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2GUHFC8RH387495/build_sheet.pdf"
+   },
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "23,424 km (Oct 27, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history; loan or lien reported on first registration (Aug 27, 2024)",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Aug 26, 2024: Fox Subaru, Fredericton NB, pre-delivery inspection, alignment, oil and filter changed, roof rack rails and trailer hitch installed",
+     "Oct 11, 2024: Fox Subaru, Fredericton NB, 2,424 km, four tires mounted and balanced",
+     "Apr 15, 2025: Fox Subaru, Fredericton NB, 11,227 km, oil and filter changed",
+     "Oct 21, 2025: Fox Subaru, Fredericton NB, 15,400 km, oil and filter changed",
+     "May 1, 2026: Fox Subaru, Fredericton NB, 19,636 km, oil and filter changed",
+     "Oct 27, 2026: Fox Subaru, Fredericton NB, 23,424 km, oil and filter changed",
+     "6 service records in total reported"
+    ],
+    "VHR #": "74243770",
+    "pdf": "incoming/JF2GUHFC8RH387495/carfax.pdf"
+   },
+   "sold": false
   }
  ]
 }
