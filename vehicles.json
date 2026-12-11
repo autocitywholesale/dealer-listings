@@ -5371,7 +5371,7 @@
     "Factory tire size (door label)": "225/65R17 102H on 17x7J rims front and rear",
     "Build date": "05/2023"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 18, 2026",
     "Last reported odometer": "80,178 km (Oct 9, 2026)",
@@ -6845,7 +6845,7 @@
     "Factory tire size (door label)": "255/70R17 S on 17x8J rims front, rear and spare",
     "Build date": "07/2024"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "Not reported",
@@ -7091,6 +7091,34 @@
    "build_sheet": {
     "spec_sheet": true,
     "pdf": "incoming/1FMJU1RG2SEA61379/build_sheet.pdf"
+   },
+   "sold": false
+  },
+  {
+   "vin": "1GC4KTEY7SF193422",
+   "year": 2025,
+   "make": "Chevrolet",
+   "model": "Silverado 3500HD",
+   "trim": "LT",
+   "km": 212078,
+   "specs": {
+    "Body": "Crew Cab pickup, 4-door",
+    "Engine": "6.6L Duramax turbo V8, diesel (L5P)",
+    "Drivetrain": "4WD",
+    "Rear wheels": "Dual rear wheels (dually)",
+    "Exterior colour": "Black",
+    "Factory tire size (door label)": "LT235/80R17ER on 17x6.5J rims front, rear and spare",
+    "Built": "Flint, Michigan, USA",
+    "Build date": "11/2024"
+   },
+   "photos": [
+    "incoming/1GC4KTEY7SF193422/1.jpg",
+    "incoming/1GC4KTEY7SF193422/2.jpg",
+    "incoming/1GC4KTEY7SF193422/3.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1GC4KTEY7SF193422/build_sheet.pdf"
    },
    "sold": false
   }
