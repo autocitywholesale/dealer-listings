@@ -7158,9 +7158,10 @@
     "Factory tire size (door label)": "225/55R18 on 18x7J rims front and rear",
     "GVWR (door label)": "2,185 kg",
     "Build date": "05/2024",
-    "Built": "Yajima Plant, Japan"
+    "Built": "Yajima Plant, Japan",
+    "Interior": "Grey cloth with orange/copper accents"
    },
-   "notes": "NHTSA VIN decode and Carfax list the trim as Sport; Onyx is the Canadian name for this trim. Factory window sticker is not available for Subaru; a VIN-decode spec sheet is attached instead, with no MSRP or option list. Trailer hitch receiver and roof rails.",
+   "notes": "NHTSA VIN decode and Carfax list the trim as Sport; Onyx is the Canadian name for this trim. Factory window sticker is not available for Subaru; a VIN-decode spec sheet is attached instead, with no MSRP or option list. Trailer hitch receiver, roof rails and power sunroof.",
    "photos": [
     "incoming/JF2GUHFC8RH387495/1.jpg",
     "incoming/JF2GUHFC8RH387495/2.jpg",
@@ -7170,7 +7171,11 @@
     "incoming/JF2GUHFC8RH387495/6.jpg",
     "incoming/JF2GUHFC8RH387495/7.jpg",
     "incoming/JF2GUHFC8RH387495/8.jpg",
-    "incoming/JF2GUHFC8RH387495/9.jpg"
+    "incoming/JF2GUHFC8RH387495/9.jpg",
+    "incoming/JF2GUHFC8RH387495/10.jpg",
+    "incoming/JF2GUHFC8RH387495/11.jpg",
+    "incoming/JF2GUHFC8RH387495/12.jpg",
+    "incoming/JF2GUHFC8RH387495/13.jpg"
    ],
    "build_sheet": {
     "spec_sheet": true,
