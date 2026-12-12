@@ -7201,6 +7201,36 @@
     "pdf": "incoming/JF2GUHFC8RH387495/carfax.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "3GNAXTEG4SL287167",
+   "slug": "6ff8ax77ecle",
+   "year": 2025,
+   "make": "Chevrolet",
+   "model": "Equinox",
+   "trim": "RS",
+   "km": 56905,
+   "specs": {
+    "Body": "SUV, 4-door",
+    "Engine": "1.5L turbo 4-cylinder, gasoline",
+    "Exterior colour": "Grey",
+    "Factory tire size (door label)": "235/55R19H on 19x7.5J rims",
+    "GVWR (door label)": "2,200 kg",
+    "Build date": "02/2025",
+    "Built": "GM Mexico, San Luis Potosi"
+   },
+   "notes": "Drivetrain not confirmed: the NHTSA VIN decode lists AWD, but the cluster display shows 2WD. The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow.",
+   "photos": [
+    "incoming/3GNAXTEG4SL287167/1.jpg",
+    "incoming/3GNAXTEG4SL287167/2.jpg",
+    "incoming/3GNAXTEG4SL287167/3.jpg",
+    "incoming/3GNAXTEG4SL287167/4.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/3GNAXTEG4SL287167/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
