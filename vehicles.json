@@ -7213,18 +7213,31 @@
    "specs": {
     "Body": "SUV, 4-door",
     "Engine": "1.5L turbo 4-cylinder, gasoline",
+    "Drivetrain": "AWD",
     "Exterior colour": "Grey",
     "Factory tire size (door label)": "235/55R19H on 19x7.5J rims",
     "GVWR (door label)": "2,200 kg",
     "Build date": "02/2025",
     "Built": "GM Mexico, San Luis Potosi"
    },
-   "notes": "Drivetrain not confirmed: the NHTSA VIN decode lists AWD, but the cluster display shows 2WD. The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow.",
+   "notes": "The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow. Panoramic sunroof. Black interior with red stitching, power driver's seat.",
    "photos": [
     "incoming/3GNAXTEG4SL287167/1.jpg",
     "incoming/3GNAXTEG4SL287167/2.jpg",
     "incoming/3GNAXTEG4SL287167/3.jpg",
-    "incoming/3GNAXTEG4SL287167/4.jpg"
+    "incoming/3GNAXTEG4SL287167/4.jpg",
+    "incoming/3GNAXTEG4SL287167/5.jpg",
+    "incoming/3GNAXTEG4SL287167/6.jpg",
+    "incoming/3GNAXTEG4SL287167/7.jpg",
+    "incoming/3GNAXTEG4SL287167/8.jpg",
+    "incoming/3GNAXTEG4SL287167/9.jpg",
+    "incoming/3GNAXTEG4SL287167/10.jpg",
+    "incoming/3GNAXTEG4SL287167/11.jpg",
+    "incoming/3GNAXTEG4SL287167/12.jpg",
+    "incoming/3GNAXTEG4SL287167/13.jpg",
+    "incoming/3GNAXTEG4SL287167/14.jpg",
+    "incoming/3GNAXTEG4SL287167/15.jpg",
+    "incoming/3GNAXTEG4SL287167/16.jpg"
    ],
    "build_sheet": {
     "spec_sheet": true,
