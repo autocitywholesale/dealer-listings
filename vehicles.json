@@ -7439,6 +7439,51 @@
     "pdf": "incoming/1GT49REY2LF269001/build_sheet.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "1GCUYEED4NZ115688",
+   "slug": "vlrl59jn1t8c",
+   "year": 2022,
+   "make": "Chevrolet",
+   "model": "Silverado 1500",
+   "trim": "RST Z71 Crew Cab 4x4",
+   "km": 153944,
+   "specs": {
+    "Body": "Pickup, Crew Cab, 4-door",
+    "Engine": "5.3L V8, gasoline (L84)",
+    "Drivetrain": "4x4",
+    "Exterior colour": "Black",
+    "Interior": "Black cloth, power driver's seat",
+    "Factory tire size (door label)": "275/60R20 S on 20x9J rims front and rear",
+    "GVWR (door label)": "3,221 kg (7,100 lb)",
+    "Build date": "10/2021",
+    "Built": "Fort Wayne, Indiana, USA"
+   },
+   "notes": "RST Z71 crew cab 4x4. Black cloth seats with power driver's seat, black running boards, 20\" RST alloys on Ridgetrak R/T all-terrain tires with good tread, dual exhaust tips. Light scratches and swirls on the rear quarter and fender above the rear wheel. Worn steering wheel leather. The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow.",
+   "photos": [
+    "incoming/1GCUYEED4NZ115688/1.jpg",
+    "incoming/1GCUYEED4NZ115688/2.jpg",
+    "incoming/1GCUYEED4NZ115688/3.jpg",
+    "incoming/1GCUYEED4NZ115688/4.jpg",
+    "incoming/1GCUYEED4NZ115688/5.jpg",
+    "incoming/1GCUYEED4NZ115688/6.jpg",
+    "incoming/1GCUYEED4NZ115688/7.jpg",
+    "incoming/1GCUYEED4NZ115688/8.jpg",
+    "incoming/1GCUYEED4NZ115688/9.jpg",
+    "incoming/1GCUYEED4NZ115688/10.jpg",
+    "incoming/1GCUYEED4NZ115688/11.jpg",
+    "incoming/1GCUYEED4NZ115688/12.jpg",
+    "incoming/1GCUYEED4NZ115688/13.jpg",
+    "incoming/1GCUYEED4NZ115688/14.jpg",
+    "incoming/1GCUYEED4NZ115688/15.jpg",
+    "incoming/1GCUYEED4NZ115688/16.jpg",
+    "incoming/1GCUYEED4NZ115688/17.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1GCUYEED4NZ115688/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
