@@ -7347,6 +7347,50 @@
     "pdf": "incoming/JF2GUHFC3RH256913/carfax.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "1FTEW1E5XKFA88716",
+   "slug": "g6tf1vu6cn6l",
+   "year": 2019,
+   "make": "Ford",
+   "model": "F-150",
+   "trim": "XLT SuperCrew 4x4",
+   "km": 95489,
+   "specs": {
+    "Body": "Pickup, SuperCrew",
+    "Engine": "5.0L V8, gasoline, 395 hp",
+    "Transmission": "Automatic",
+    "Drivetrain": "4x4",
+    "Exterior colour": "White",
+    "Interior": "Grey cloth, power driver's seat",
+    "Factory tire size (door label)": "P275/55R20 113T on 20x8.5J rims front and rear",
+    "Build date": "01/2019",
+    "Built": "Dearborn, Michigan, USA"
+   },
+   "notes": "XTR 4x4 package. Panoramic twin-panel sunroof, grey cloth interior, power driver's seat, chrome 20\" wheels, running boards, bug deflector, window visors and tonneau cover. Scratches on the rear chrome bumper. Ford has not released a window sticker for this VIN, so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow.",
+   "photos": [
+    "incoming/1FTEW1E5XKFA88716/1.jpg",
+    "incoming/1FTEW1E5XKFA88716/2.jpg",
+    "incoming/1FTEW1E5XKFA88716/3.jpg",
+    "incoming/1FTEW1E5XKFA88716/4.jpg",
+    "incoming/1FTEW1E5XKFA88716/5.jpg",
+    "incoming/1FTEW1E5XKFA88716/6.jpg",
+    "incoming/1FTEW1E5XKFA88716/7.jpg",
+    "incoming/1FTEW1E5XKFA88716/8.jpg",
+    "incoming/1FTEW1E5XKFA88716/9.jpg",
+    "incoming/1FTEW1E5XKFA88716/10.jpg",
+    "incoming/1FTEW1E5XKFA88716/11.jpg",
+    "incoming/1FTEW1E5XKFA88716/12.jpg",
+    "incoming/1FTEW1E5XKFA88716/13.jpg",
+    "incoming/1FTEW1E5XKFA88716/14.jpg",
+    "incoming/1FTEW1E5XKFA88716/15.jpg",
+    "incoming/1FTEW1E5XKFA88716/16.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1FTEW1E5XKFA88716/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
