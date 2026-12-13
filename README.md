@@ -27,3 +27,6 @@ Photos are auto-rotated and resized to max 1600 px (plus a 640 px thumbnail). Se
 ## Carfax + spec sheet on every listing (do this for each new vehicle)
 - Carfax: save the PDF as `incoming/<VIN>/carfax.pdf`, fill `carfax` (summary fields, `records`, `pdf`, optional `url` = online report link, shown as a link).
 - Build sheet: if a real window sticker/build sheet exists, use `build_sheet.pdf` path with msrp/packages/options. If not, save the NHTSA decode to `incoming/<VIN>/vpic.json` (https://vpic.nhtsa.dot.gov/api/vehicles/decodevinvalues/<VIN>?format=json), run `python3 make_specsheet.py <VIN>` and set `"build_sheet":{"spec_sheet":true,"pdf":"incoming/<VIN>/build_sheet.pdf"}`. The page then shows a "Factory specifications" section (never labelled as a window sticker; no MSRP/options invented).
+
+## Saving photos (shrunk on save)
+Use `python3 save_photos.py <VIN> <photo> [<photo> ...]` to put photos in `incoming/<VIN>/`: it stores each at max 1600 px long side, JPEG quality 82, upright, as the next N.jpg, skips duplicates, and prints the paths to add to `vehicles.json` "photos". Never commit full-size originals. `build.py` resizes in parallel with a cache outside the repo. The Pages workflow only checks out unsold cars' photos.

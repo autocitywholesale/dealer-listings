@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Auto City dealer listing site from vehicles.json into dist/.
 Usage: python3 build.py [--deploy]  (prints each unsold car's private share URL)"""
-import json, os, secrets, shutil, string, subprocess, sys, html, urllib.parse
+import concurrent.futures, hashlib, json, os, secrets, shutil, string, subprocess, sys, html, urllib.parse
 from PIL import Image, ImageOps
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
@@ -139,14 +139,34 @@ def new_slug(): return "".join(secrets.choice(SLUG_CHARS) for _ in range(12))
 def share_url(v): return BASE + "v/" + v["slug"] + "/"
 def title(v): return " ".join(str(v.get(k, "")) for k in ("year", "make", "model", "trim") if v.get(k))
 def money(x): return f"${x:,.0f}" if isinstance(x, (int, float)) else e(x)
+def _resize_job(args):
+    """Resize one photo (max 1600px, q82) and optionally its 640px thumb. Cached on disk by source path+size+mtime."""
+    src, out, thumb, cache = args
+    key = hashlib.sha1(f"{os.path.relpath(src, ROOT)}|{os.path.getsize(src)}|{os.stat(src).st_mtime_ns}".encode()).hexdigest()
+    cj, ct = os.path.join(cache, key + ".jpg"), os.path.join(cache, key + ".thumb.jpg")
+    if not (os.path.exists(cj) and (not thumb or os.path.exists(ct))):
+        raw = Image.open(src)
+        if raw.format == "JPEG" and raw.mode == "RGB" and max(raw.size) <= 1600 and raw.getexif().get(274, 1) == 1:
+            im = raw.copy(); tmp = cj + f".{os.getpid()}.tmp"; shutil.copyfile(src, tmp); os.replace(tmp, cj)  # already shrunk by save_photos.py: no second re-encode
+        else:
+            im = ImageOps.exif_transpose(raw).convert("RGB"); im.thumbnail((1600, 1600))
+            tmp = cj + f".{os.getpid()}.tmp"; im.save(tmp, "JPEG", quality=82, optimize=True); os.replace(tmp, cj)
+        if thumb:
+            t = im.copy(); t.thumbnail((640, 640)); tmp = ct + f".{os.getpid()}.tmp"; t.save(tmp, "JPEG", quality=80); os.replace(tmp, ct)
+    shutil.copyfile(cj, out)
+    if thumb: shutil.copyfile(ct, thumb)
 def photos(v):
     out, d = [], os.path.join(DIST, "v", v["slug"]); os.makedirs(d, exist_ok=True)
+    cache = os.environ.get("IMGCACHE") or os.path.join(os.path.dirname(ROOT), ".dealer-listings-imgcache"); os.makedirs(cache, exist_ok=True)
+    jobs = []
     for i, p in enumerate(v.get("photos", [])):
         src = p if os.path.isabs(p) else os.path.join(ROOT, p)
-        im = ImageOps.exif_transpose(Image.open(src)).convert("RGB"); im.thumbnail((1600, 1600))
-        n = f"{i+1:02d}.jpg"; im.save(os.path.join(d, n), quality=82, optimize=True)
-        if i == 0: t = im.copy(); t.thumbnail((640, 640)); t.save(os.path.join(d, "thumb.jpg"), quality=80)
-        out.append(n)
+        n = f"{i+1:02d}.jpg"
+        jobs.append((src, os.path.join(d, n), os.path.join(d, "thumb.jpg") if i == 0 else None, cache)); out.append(n)
+    if len(jobs) > 1 and (os.cpu_count() or 1) > 1:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 1)) as ex: list(ex.map(_resize_job, jobs))
+    else:
+        for j in jobs: _resize_job(j)
     return out
 def rows(dct): return "<table>" + "".join(f"<tr><td>{e(k)}</td><td>{e(val)}</td></tr>" for k, val in dct.items()) + "</table>"
 def vpage(v, imgs):
