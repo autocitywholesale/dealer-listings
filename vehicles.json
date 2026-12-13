@@ -7285,6 +7285,68 @@
     "pdf": "incoming/KL77LFE22SC156199/build_sheet.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "JF2GUHFC3RH256913",
+   "slug": "ul5vwzji7qi1",
+   "year": 2024,
+   "make": "Subaru",
+   "model": "Crosstrek",
+   "trim": "Onyx",
+   "km": 43000,
+   "specs": {
+    "Body": "SUV, 5-door",
+    "Engine": "2.5L 4-cylinder, gasoline, 182 hp",
+    "Transmission": "CVT",
+    "Drivetrain": "AWD",
+    "Exterior colour": "White",
+    "Factory tire size (door label)": "225/55R18 on 18x7J rims front and rear",
+    "GVWR (door label)": "2,185 kg",
+    "Build date": "06/2023",
+    "Built": "Japan",
+    "Interior": "Grey cloth with yellow/orange accents"
+   },
+   "notes": "NHTSA VIN decode and Carfax list the trim as Sport; Onyx is the Canadian name for this trim. Factory window sticker is not available for Subaru; a VIN-decode spec sheet is attached instead, with no MSRP or option list. Scuffs and scrapes on the lower left front door and rocker area. Grey cloth interior with yellow/orange accents, power driver's seat. Roof rails.",
+   "photos": [
+    "incoming/JF2GUHFC3RH256913/1.jpg",
+    "incoming/JF2GUHFC3RH256913/2.jpg",
+    "incoming/JF2GUHFC3RH256913/3.jpg",
+    "incoming/JF2GUHFC3RH256913/4.jpg",
+    "incoming/JF2GUHFC3RH256913/5.jpg",
+    "incoming/JF2GUHFC3RH256913/6.jpg",
+    "incoming/JF2GUHFC3RH256913/7.jpg",
+    "incoming/JF2GUHFC3RH256913/8.jpg",
+    "incoming/JF2GUHFC3RH256913/9.jpg",
+    "incoming/JF2GUHFC3RH256913/10.jpg",
+    "incoming/JF2GUHFC3RH256913/11.jpg",
+    "incoming/JF2GUHFC3RH256913/12.jpg",
+    "incoming/JF2GUHFC3RH256913/13.jpg",
+    "incoming/JF2GUHFC3RH256913/14.jpg",
+    "incoming/JF2GUHFC3RH256913/15.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/JF2GUHFC3RH256913/build_sheet.pdf"
+   },
+   "carfax": {
+    "Report date": "November 17, 2026",
+    "Last reported odometer": "39,957 km (Sep 4, 2026)",
+    "Accidents/damage": "No accidents or damage reported",
+    "Registration": "New Brunswick only, Normal branding; no U.S. history; loan or lien reported on first registration (Nov 21, 2023)",
+    "Owners": "1",
+    "Open recalls": "None",
+    "records": [
+     "Nov 22, 2023: Fox Subaru, Fredericton NB, pre-delivery inspection, oil and filter changed",
+     "Sep 25, 2024: Fox Subaru, Fredericton NB, 8,922 km, oil and filter changed, one tire replaced, tire repaired",
+     "Nov 29, 2025: Fox Subaru, Fredericton NB, 22,816 km, four tires balanced, tire repaired",
+     "May 28, 2026: Fox Subaru, Fredericton NB, 32,188 km, oil and filter changed",
+     "Sep 4, 2026: Fox Subaru, Fredericton NB, 39,957 km, front and rear brake pads and rotors replaced",
+     "10 service records in total reported"
+    ],
+    "VHR #": "74246326",
+    "pdf": "incoming/JF2GUHFC3RH256913/carfax.pdf"
+   },
+   "sold": false
   }
  ]
 }
