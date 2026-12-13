@@ -7263,7 +7263,7 @@
     "Build date": "10/2024",
     "Built": "GM Korea"
    },
-   "notes": "The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow. The cluster shows a \"Change Engine Oil Soon\" message.",
+   "notes": "The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow. The cluster shows a \"Change Engine Oil Soon\" message. Black and grey cloth interior.",
    "photos": [
     "incoming/KL77LFE22SC156199/1.jpg",
     "incoming/KL77LFE22SC156199/2.jpg",
@@ -7273,7 +7273,12 @@
     "incoming/KL77LFE22SC156199/6.jpg",
     "incoming/KL77LFE22SC156199/7.jpg",
     "incoming/KL77LFE22SC156199/8.jpg",
-    "incoming/KL77LFE22SC156199/9.jpg"
+    "incoming/KL77LFE22SC156199/9.jpg",
+    "incoming/KL77LFE22SC156199/10.jpg",
+    "incoming/KL77LFE22SC156199/11.jpg",
+    "incoming/KL77LFE22SC156199/12.jpg",
+    "incoming/KL77LFE22SC156199/13.jpg",
+    "incoming/KL77LFE22SC156199/14.jpg"
    ],
    "build_sheet": {
     "spec_sheet": true,
