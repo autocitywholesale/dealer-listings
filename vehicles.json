@@ -7391,6 +7391,54 @@
     "pdf": "incoming/1FTEW1E5XKFA88716/build_sheet.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "1GT49REY2LF269001",
+   "slug": "yscqja0ktpfv",
+   "year": 2020,
+   "make": "GMC",
+   "model": "Sierra 2500HD",
+   "trim": "Denali Crew Cab",
+   "km": 224000,
+   "specs": {
+    "Body": "Pickup, Crew Cab, 4-door",
+    "Engine": "6.6L Duramax turbo V8, diesel (L5P)",
+    "Drivetrain": "4x4",
+    "Exterior colour": "Black",
+    "Interior": "Black leather, power seats",
+    "Factory tire size (door label)": "LT275/65R20ES on 20x8.5J rims front and rear",
+    "GVWR (door label)": "5,148 kg (11,350 lb)",
+    "Build date": "06/2020",
+    "Built": "Flint, Michigan, USA"
+   },
+   "notes": "Denali HD with black leather and power seats. Aftermarket carbon-fibre-style steering wheel and interior trim. Black aftermarket wheels on Open Country tires, running boards and tonneau cover. Tow/wheel-lift setup: Ratler hitch and underlift on the rear, hydraulic winch and boom in the bed, air gauge and switch panel on the lower dash, overhead light bar and antennas. Light surface rust on the rear frame and suspension. The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow.",
+   "photos": [
+    "incoming/1GT49REY2LF269001/1.jpg",
+    "incoming/1GT49REY2LF269001/2.jpg",
+    "incoming/1GT49REY2LF269001/3.jpg",
+    "incoming/1GT49REY2LF269001/4.jpg",
+    "incoming/1GT49REY2LF269001/5.jpg",
+    "incoming/1GT49REY2LF269001/6.jpg",
+    "incoming/1GT49REY2LF269001/7.jpg",
+    "incoming/1GT49REY2LF269001/8.jpg",
+    "incoming/1GT49REY2LF269001/9.jpg",
+    "incoming/1GT49REY2LF269001/10.jpg",
+    "incoming/1GT49REY2LF269001/11.jpg",
+    "incoming/1GT49REY2LF269001/12.jpg",
+    "incoming/1GT49REY2LF269001/13.jpg",
+    "incoming/1GT49REY2LF269001/14.jpg",
+    "incoming/1GT49REY2LF269001/15.jpg",
+    "incoming/1GT49REY2LF269001/16.jpg",
+    "incoming/1GT49REY2LF269001/17.jpg",
+    "incoming/1GT49REY2LF269001/18.jpg",
+    "incoming/1GT49REY2LF269001/19.jpg",
+    "incoming/1GT49REY2LF269001/20.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1GT49REY2LF269001/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
