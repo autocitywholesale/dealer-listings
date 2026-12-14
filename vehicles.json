@@ -7484,6 +7484,51 @@
     "pdf": "incoming/1GCUYEED4NZ115688/build_sheet.pdf"
    },
    "sold": false
+  },
+  {
+   "vin": "1GCVKREC3HZ230260",
+   "slug": "wm8z45iytniz",
+   "year": 2017,
+   "make": "Chevrolet",
+   "model": "Silverado 1500",
+   "trim": "LT Double Cab 4x4",
+   "km": 98334,
+   "specs": {
+    "Body": "Pickup, Double Cab, 4-door",
+    "Engine": "5.3L V8, gasoline",
+    "Drivetrain": "4x4",
+    "Exterior colour": "Grey",
+    "Interior": "Black leather, power driver's seat",
+    "Factory tire size (door label)": "P265/65R18 T on 18x8.5J rims",
+    "GVWR (door label)": "3,266 kg (7,200 lb)",
+    "Build date": "01/2017",
+    "Built": "Fort Wayne, Indiana, USA"
+   },
+   "notes": "LT Double Cab 4x4. Black leather seats with power driver's seat, running boards, 18\" alloys on Cooper Discoverer Stronghold all-terrain tires with good tread. NB inspection good to 2027. Rust on the rockers/frame below the doors and at the rear wheel arch; scratches on the box side. The GM window sticker could not be downloaded (access denied), so a VIN-decode spec sheet is attached instead, with no MSRP or option list. Carfax to follow.",
+   "photos": [
+    "incoming/1GCVKREC3HZ230260/3.jpg",
+    "incoming/1GCVKREC3HZ230260/4.jpg",
+    "incoming/1GCVKREC3HZ230260/5.jpg",
+    "incoming/1GCVKREC3HZ230260/6.jpg",
+    "incoming/1GCVKREC3HZ230260/7.jpg",
+    "incoming/1GCVKREC3HZ230260/8.jpg",
+    "incoming/1GCVKREC3HZ230260/9.jpg",
+    "incoming/1GCVKREC3HZ230260/10.jpg",
+    "incoming/1GCVKREC3HZ230260/11.jpg",
+    "incoming/1GCVKREC3HZ230260/12.jpg",
+    "incoming/1GCVKREC3HZ230260/13.jpg",
+    "incoming/1GCVKREC3HZ230260/14.jpg",
+    "incoming/1GCVKREC3HZ230260/15.jpg",
+    "incoming/1GCVKREC3HZ230260/16.jpg",
+    "incoming/1GCVKREC3HZ230260/17.jpg",
+    "incoming/1GCVKREC3HZ230260/2.jpg",
+    "incoming/1GCVKREC3HZ230260/1.jpg"
+   ],
+   "build_sheet": {
+    "spec_sheet": true,
+    "pdf": "incoming/1GCVKREC3HZ230260/build_sheet.pdf"
+   },
+   "sold": false
   }
  ]
 }
