@@ -6156,7 +6156,7 @@
     "Engine": "6.7L 6-cylinder turbo diesel (Cummins)",
     "Drivetrain": "4WD"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "203,000 km (Mar 13, 2026)",
