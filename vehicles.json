@@ -3515,7 +3515,7 @@
     "Body": "Hatchback, 5-door",
     "Engine": "2.0L 4-cylinder, gasoline"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "October 26, 2026",
     "Last reported odometer": "67,312 km (May 16, 2022)",
