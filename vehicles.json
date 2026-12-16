@@ -6668,7 +6668,7 @@
     "Drivetrain": "4x2",
     "Build date": "08/2021"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "93,719 km (Feb 17, 2026)",
