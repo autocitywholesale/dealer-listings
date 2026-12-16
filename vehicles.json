@@ -5634,7 +5634,7 @@
     "Factory tire size (door label)": "245/45R19 H on 19x8J rims front and rear",
     "Build date": "11/2023"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "October 29, 2026",
     "Last reported odometer": "51,868 km",
