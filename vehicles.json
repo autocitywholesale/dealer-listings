@@ -6532,7 +6532,7 @@
     "Drivetrain": "AWD",
     "Factory tire size (door label)": "225/60R18 100H on 18x7J rims front and rear"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "126,916 km (Nov 17, 2026)",
