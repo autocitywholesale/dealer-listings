@@ -6230,7 +6230,7 @@
     "Factory tire size (door label)": "P225/55R18 on 18x7.0J rims",
     "Build date": "11/2016"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "122,263 km (Jul 21, 2026)",
