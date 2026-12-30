@@ -6037,7 +6037,7 @@
     "Drivetrain": "AWD",
     "Factory rims (door label)": "18x7J front and rear"
    },
-   "sold": false,
+   "sold": true,
    "carfax": {
     "Report date": "November 30, 2026",
     "Last reported odometer": "145,805 km (Oct 19, 2026)",
